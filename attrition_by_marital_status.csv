@@ -1,0 +1,4 @@
+marital_status,headcount,leavers,attrition_rate_%
+Divorced,325,40,12.3
+Married,699,93,13.3
+Single,476,104,21.8

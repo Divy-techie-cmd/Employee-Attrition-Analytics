@@ -1,0 +1,13 @@
+feature,effect,direction
+overtime_Yes,0.9629511896846404,raises attrition risk
+monthly_income,-0.8122719152867269,lowers attrition risk
+job_role_HR Manager,0.6929890968073055,raises attrition risk
+job_role_Recruiter,-0.673076996965114,lowers attrition risk
+job_role_Manufacturing Director,-0.49296965059756764,lowers attrition risk
+marital_status_Single,0.45474257433785265,raises attrition risk
+marital_status_Divorced,-0.43681227776671466,lowers attrition risk
+age,-0.34415241521762807,lowers attrition risk
+num_companies_worked,0.32641166832545127,raises attrition risk
+job_satisfaction,-0.29439251984308545,lowers attrition risk
+business_travel_Travel_Rarely,-0.2843226133024573,lowers attrition risk
+work_life_balance,-0.27642468420498056,lowers attrition risk

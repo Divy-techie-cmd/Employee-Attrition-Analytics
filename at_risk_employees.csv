@@ -1,0 +1,1264 @@
+employee_id,department,job_role,monthly_income,overtime,job_satisfaction,years_since_last_promotion,risk_score,risk_band
+E3206,Human Resources,HR Manager,20800.0,Yes,4,1,0.979,High
+E2801,Human Resources,HR Manager,54500.0,Yes,2,0,0.966,High
+E3152,Research & Development,Research Scientist,15000.0,Yes,3,4,0.954,High
+E3091,Research & Development,Research Scientist,28800.0,Yes,2,1,0.938,High
+E2984,Sales,Sales Representative,15000.0,Yes,2,1,0.925,High
+E2950,Human Resources,HR Manager,16600.0,Yes,2,1,0.917,High
+E2559,Research & Development,Healthcare Rep,33200.0,Yes,2,2,0.915,High
+E2539,Research & Development,Research Scientist,21100.0,Yes,3,1,0.907,High
+E2463,Research & Development,Healthcare Rep,19700.0,Yes,3,4,0.903,High
+E2238,Research & Development,Healthcare Rep,23700.0,Yes,4,0,0.898,High
+E3243,Human Resources,HR Manager,15000.0,Yes,3,2,0.898,High
+E3309,Research & Development,Research Scientist,63100.0,Yes,2,1,0.89,High
+E2357,Research & Development,Research Scientist,70400.0,Yes,1,2,0.887,High
+E2266,Human Resources,HR Executive,15000.0,Yes,4,1,0.885,High
+E3373,Sales,Sales Representative,43300.0,Yes,1,1,0.884,High
+E2561,Human Resources,HR Executive,16600.0,No,3,3,0.883,High
+E3217,Research & Development,Research Scientist,22200.0,Yes,1,3,0.882,High
+E2761,Research & Development,Healthcare Rep,43400.0,No,1,1,0.872,High
+E3097,Sales,Sales Representative,57800.0,Yes,4,0,0.87,High
+E2286,Research & Development,Manufacturing Director,25100.0,Yes,1,3,0.868,High
+E3162,Sales,Sales Manager,29400.0,Yes,1,0,0.862,High
+E3466,Sales,Sales Manager,42200.0,Yes,3,1,0.855,High
+E3428,Research & Development,Research Scientist,18500.0,Yes,2,1,0.845,High
+E2304,Research & Development,Healthcare Rep,19700.0,No,1,1,0.841,High
+E2777,Human Resources,HR Manager,44600.0,No,1,0,0.841,High
+E3355,Sales,Sales Representative,15000.0,Yes,4,2,0.84,High
+E3382,Research & Development,Research Scientist,27800.0,Yes,3,2,0.836,High
+E3335,Sales,Sales Executive,15000.0,Yes,3,1,0.835,High
+E2778,Research & Development,Healthcare Rep,15000.0,Yes,4,6,0.833,High
+E2442,Sales,Sales Manager,17600.0,No,2,0,0.831,High
+E2964,Research & Development,Healthcare Rep,16300.0,No,1,1,0.831,High
+E2081,Human Resources,HR Executive,19900.0,No,1,2,0.83,High
+E2048,Research & Development,Healthcare Rep,20800.0,Yes,3,2,0.829,High
+E3108,Human Resources,HR Executive,15000.0,Yes,4,3,0.829,High
+E2154,Sales,Sales Representative,18500.0,Yes,2,1,0.824,High
+E2461,Sales,Sales Manager,19300.0,Yes,3,1,0.817,High
+E2743,Research & Development,Research Scientist,15000.0,Yes,3,1,0.817,High
+E2827,Human Resources,HR Manager,15000.0,No,1,0,0.817,High
+E2105,Research & Development,Research Scientist,27100.0,Yes,1,1,0.815,High
+E3100,Sales,Sales Executive,73100.0,No,1,2,0.808,High
+E3312,Sales,Sales Manager,44400.0,Yes,1,2,0.8,High
+E2669,Research & Development,Healthcare Rep,38700.0,Yes,3,0,0.794,High
+E3127,Sales,Sales Representative,18300.0,No,1,2,0.793,High
+E2905,Research & Development,Research Scientist,15000.0,Yes,3,2,0.789,High
+E2420,Sales,Sales Executive,35500.0,Yes,3,3,0.786,High
+E2194,Sales,Sales Manager,47000.0,Yes,3,2,0.785,High
+E3120,Human Resources,Recruiter,25500.0,Yes,1,1,0.783,High
+E2448,Research & Development,Healthcare Rep,17600.0,Yes,4,1,0.776,High
+E2880,Research & Development,Lab Technician,15200.0,Yes,2,0,0.774,High
+E3177,Research & Development,Research Scientist,21200.0,Yes,3,3,0.774,High
+E2476,Research & Development,Healthcare Rep,21600.0,Yes,4,3,0.774,High
+E3317,Sales,Sales Manager,24500.0,Yes,2,2,0.772,High
+E2524,Research & Development,Research Scientist,21000.0,No,3,0,0.77,High
+E2317,Research & Development,Manufacturing Director,16500.0,Yes,1,0,0.769,High
+E2388,Sales,Sales Manager,15000.0,Yes,1,2,0.769,High
+E3146,Sales,Sales Manager,20800.0,Yes,4,0,0.767,High
+E2725,Research & Development,Research Scientist,44700.0,Yes,1,2,0.766,High
+E2195,Sales,Sales Manager,15000.0,No,2,1,0.764,High
+E3028,Research & Development,Manufacturing Director,15000.0,No,1,2,0.76,High
+E2996,Sales,Sales Manager,53200.0,Yes,3,3,0.76,High
+E2828,Research & Development,Healthcare Rep,15800.0,No,2,1,0.756,High
+E2738,Research & Development,Healthcare Rep,22700.0,No,1,1,0.755,High
+E3058,Sales,Sales Representative,34000.0,No,1,1,0.755,High
+E2924,Research & Development,Healthcare Rep,25800.0,Yes,1,0,0.754,High
+E3049,Research & Development,Research Scientist,46100.0,No,3,2,0.751,High
+E3285,Research & Development,Healthcare Rep,41000.0,Yes,1,4,0.751,High
+E2305,Sales,Sales Manager,15000.0,No,1,1,0.75,High
+E2837,Sales,Sales Executive,34000.0,No,2,0,0.749,High
+E2353,Research & Development,Lab Technician,15000.0,Yes,3,2,0.747,High
+E2935,Research & Development,Lab Technician,43200.0,Yes,1,4,0.746,High
+E3071,Human Resources,HR Executive,20600.0,Yes,4,2,0.741,High
+E2809,Research & Development,Lab Technician,67200.0,Yes,3,0,0.741,High
+E2838,Research & Development,Healthcare Rep,34000.0,Yes,4,2,0.741,High
+E3431,Research & Development,Lab Technician,16400.0,Yes,4,1,0.739,High
+E2548,Research & Development,Manufacturing Director,64000.0,Yes,1,1,0.739,High
+E3339,Human Resources,Recruiter,26500.0,Yes,4,3,0.739,High
+E2624,Sales,Sales Representative,23400.0,No,3,1,0.738,High
+E3448,Sales,Sales Manager,26800.0,Yes,4,0,0.737,High
+E2240,Research & Development,Research Scientist,22100.0,Yes,2,2,0.735,High
+E3070,Research & Development,Manufacturing Director,41200.0,No,4,0,0.734,High
+E2486,Sales,Sales Representative,24100.0,Yes,1,1,0.732,High
+E3221,Sales,Sales Representative,60500.0,No,2,3,0.731,High
+E2386,Research & Development,Healthcare Rep,17700.0,No,3,1,0.73,High
+E2878,Human Resources,HR Executive,48100.0,No,4,1,0.729,High
+E2696,Research & Development,Healthcare Rep,58400.0,Yes,4,2,0.728,High
+E3220,Sales,Sales Representative,40500.0,No,3,1,0.727,High
+E3083,Research & Development,Research Scientist,25500.0,Yes,2,1,0.727,High
+E2532,Sales,Sales Manager,65500.0,Yes,3,1,0.726,High
+E3095,Research & Development,Manufacturing Director,59900.0,No,1,0,0.726,High
+E2040,Research & Development,Healthcare Rep,71500.0,Yes,1,2,0.725,High
+E3237,Research & Development,Research Scientist,15000.0,No,1,0,0.724,High
+E2411,Human Resources,Recruiter,44500.0,Yes,1,0,0.724,High
+E3155,Sales,Sales Executive,16500.0,No,1,0,0.72,High
+E2321,Research & Development,Research Scientist,39600.0,Yes,1,0,0.719,High
+E3302,Human Resources,HR Manager,44400.0,No,1,2,0.717,High
+E3113,Human Resources,HR Manager,15500.0,No,3,1,0.716,High
+E2520,Sales,Sales Representative,27400.0,No,3,2,0.715,High
+E2193,Sales,Sales Executive,38900.0,Yes,3,3,0.715,High
+E2887,Human Resources,HR Manager,50900.0,Yes,1,3,0.713,High
+E3326,Sales,Sales Manager,15000.0,No,1,1,0.711,High
+E3104,Research & Development,Manufacturing Director,40900.0,Yes,3,1,0.71,High
+E3016,Research & Development,Lab Technician,15500.0,No,2,0,0.709,High
+E2422,Research & Development,Research Scientist,16300.0,Yes,3,2,0.708,High
+E2690,Research & Development,Research Scientist,31700.0,No,3,4,0.707,High
+E2236,Research & Development,Research Scientist,58100.0,No,1,2,0.706,High
+E2693,Sales,Sales Representative,71000.0,Yes,4,1,0.706,High
+E3046,Research & Development,Manufacturing Director,23800.0,Yes,2,3,0.704,High
+E2061,Sales,Sales Manager,26500.0,No,2,2,0.703,High
+E2929,Sales,Sales Manager,48800.0,Yes,3,2,0.703,High
+E2686,Research & Development,Lab Technician,19500.0,No,1,2,0.703,High
+E2096,Sales,Sales Manager,21000.0,No,1,1,0.699,High
+E2472,Sales,Sales Manager,21300.0,Yes,3,2,0.699,High
+E2383,Sales,Sales Representative,20200.0,No,2,0,0.699,High
+E2274,Sales,Sales Executive,15000.0,Yes,1,1,0.698,High
+E2177,Sales,Sales Manager,28200.0,No,1,1,0.698,High
+E3253,Sales,Sales Representative,42100.0,Yes,1,3,0.697,High
+E3277,Research & Development,Manufacturing Director,38700.0,Yes,3,3,0.697,High
+E2789,Research & Development,Manufacturing Director,25000.0,No,1,2,0.697,High
+E2728,Research & Development,Lab Technician,18800.0,Yes,1,1,0.696,High
+E3401,Human Resources,HR Manager,45600.0,No,2,1,0.695,High
+E3055,Research & Development,Research Scientist,20900.0,Yes,1,3,0.694,High
+E2625,Research & Development,Research Scientist,15000.0,No,1,1,0.693,High
+E2941,Research & Development,Manufacturing Director,25000.0,No,1,1,0.691,High
+E3014,Sales,Sales Manager,49500.0,Yes,4,2,0.69,High
+E3353,Human Resources,Recruiter,16600.0,No,1,4,0.689,High
+E2457,Sales,Sales Manager,23700.0,Yes,1,1,0.689,High
+E2868,Sales,Sales Executive,26300.0,No,3,5,0.687,High
+E2027,Sales,Sales Representative,47300.0,No,3,2,0.686,Medium
+E2460,Human Resources,HR Manager,25900.0,No,3,2,0.685,Medium
+E2214,Research & Development,Research Scientist,18600.0,Yes,2,4,0.685,Medium
+E3300,Sales,Sales Representative,24200.0,No,1,1,0.684,Medium
+E3191,Research & Development,Research Scientist,21000.0,Yes,4,2,0.684,Medium
+E2962,Research & Development,Healthcare Rep,27200.0,Yes,3,2,0.682,Medium
+E2406,Sales,Sales Executive,69200.0,Yes,4,4,0.682,Medium
+E3427,Sales,Sales Executive,43600.0,No,2,2,0.678,Medium
+E2739,Research & Development,Research Scientist,15000.0,No,2,0,0.677,Medium
+E3254,Research & Development,Research Scientist,47600.0,No,3,0,0.677,Medium
+E3311,Research & Development,Lab Technician,46500.0,Yes,2,1,0.674,Medium
+E2358,Research & Development,Healthcare Rep,47200.0,Yes,3,1,0.674,Medium
+E2510,Human Resources,HR Executive,46400.0,No,3,1,0.672,Medium
+E2229,Sales,Sales Representative,22100.0,Yes,3,0,0.672,Medium
+E2610,Sales,Sales Executive,38700.0,Yes,2,2,0.671,Medium
+E2294,Human Resources,HR Executive,15000.0,Yes,3,4,0.669,Medium
+E2212,Research & Development,Healthcare Rep,33700.0,No,1,1,0.669,Medium
+E2600,Human Resources,HR Executive,25600.0,No,4,2,0.667,Medium
+E2200,Research & Development,Healthcare Rep,15000.0,No,3,1,0.667,Medium
+E3298,Sales,Sales Representative,40600.0,Yes,3,2,0.665,Medium
+E2577,Human Resources,Recruiter,43800.0,Yes,3,0,0.665,Medium
+E2505,Sales,Sales Representative,17900.0,No,2,3,0.663,Medium
+E3010,Research & Development,Healthcare Rep,74100.0,Yes,3,1,0.663,Medium
+E3354,Research & Development,Healthcare Rep,35900.0,No,2,0,0.662,Medium
+E2908,Sales,Sales Manager,67600.0,Yes,2,4,0.662,Medium
+E2283,Research & Development,Manufacturing Director,15000.0,Yes,4,4,0.661,Medium
+E2815,Research & Development,Manufacturing Director,25300.0,Yes,4,1,0.661,Medium
+E3112,Research & Development,Healthcare Rep,90500.0,Yes,3,1,0.659,Medium
+E2796,Research & Development,Healthcare Rep,16300.0,No,3,2,0.656,Medium
+E2972,Sales,Sales Representative,56600.0,Yes,3,2,0.656,Medium
+E2697,Research & Development,Manufacturing Director,51800.0,No,1,2,0.656,Medium
+E3053,Sales,Sales Representative,65700.0,No,1,2,0.655,Medium
+E2800,Research & Development,Healthcare Rep,71000.0,Yes,2,0,0.654,Medium
+E2791,Sales,Sales Representative,15000.0,Yes,3,2,0.653,Medium
+E3134,Sales,Sales Manager,30700.0,No,2,1,0.653,Medium
+E2149,Research & Development,Manufacturing Director,44000.0,Yes,2,2,0.653,Medium
+E2940,Research & Development,Manufacturing Director,16500.0,Yes,3,2,0.653,Medium
+E3241,Sales,Sales Manager,47900.0,Yes,3,1,0.652,Medium
+E2058,Research & Development,Lab Technician,25500.0,Yes,1,3,0.651,Medium
+E2366,Research & Development,Healthcare Rep,46900.0,Yes,4,0,0.651,Medium
+E2062,Research & Development,Healthcare Rep,42500.0,No,3,4,0.651,Medium
+E2719,Research & Development,Manufacturing Director,20500.0,No,2,2,0.651,Medium
+E3077,Sales,Sales Manager,48600.0,No,1,4,0.65,Medium
+E2470,Human Resources,HR Executive,45700.0,Yes,4,2,0.65,Medium
+E3161,Human Resources,HR Manager,46700.0,No,3,2,0.647,Medium
+E2291,Research & Development,Research Scientist,19800.0,No,1,0,0.646,Medium
+E2116,Research & Development,Research Scientist,15500.0,No,1,0,0.646,Medium
+E3289,Research & Development,Research Scientist,37500.0,No,4,1,0.645,Medium
+E3106,Research & Development,Healthcare Rep,20800.0,Yes,3,3,0.644,Medium
+E2155,Sales,Sales Manager,33000.0,No,4,1,0.644,Medium
+E2732,Research & Development,Healthcare Rep,25700.0,No,4,1,0.643,Medium
+E3008,Human Resources,HR Executive,30900.0,Yes,4,3,0.642,Medium
+E2734,Sales,Sales Manager,46700.0,Yes,3,4,0.641,Medium
+E3034,Research & Development,Manufacturing Director,41700.0,Yes,3,0,0.641,Medium
+E2833,Research & Development,Manufacturing Director,76200.0,Yes,3,3,0.64,Medium
+E2775,Sales,Sales Executive,19800.0,Yes,3,0,0.639,Medium
+E2729,Research & Development,Manufacturing Director,23600.0,Yes,3,3,0.638,Medium
+E2303,Research & Development,Research Scientist,55500.0,No,3,1,0.636,Medium
+E3482,Sales,Sales Executive,97300.0,Yes,1,1,0.635,Medium
+E2787,Research & Development,Lab Technician,42900.0,No,2,1,0.635,Medium
+E2374,Research & Development,Research Scientist,90900.0,Yes,1,3,0.634,Medium
+E2188,Sales,Sales Manager,15000.0,No,3,0,0.632,Medium
+E2082,Human Resources,Recruiter,44300.0,Yes,3,1,0.63,Medium
+E2804,Research & Development,Lab Technician,31400.0,No,3,1,0.63,Medium
+E2169,Research & Development,Research Scientist,35000.0,No,1,2,0.629,Medium
+E2768,Research & Development,Healthcare Rep,23400.0,No,3,1,0.629,Medium
+E3483,Research & Development,Lab Technician,16800.0,No,3,1,0.628,Medium
+E3029,Sales,Sales Executive,48900.0,Yes,3,2,0.628,Medium
+E2818,Research & Development,Lab Technician,16900.0,No,1,2,0.628,Medium
+E3137,Research & Development,Research Scientist,48600.0,No,2,0,0.628,Medium
+E2683,Research & Development,Healthcare Rep,31500.0,No,1,1,0.627,Medium
+E3047,Research & Development,Research Scientist,73200.0,No,1,3,0.626,Medium
+E2364,Research & Development,Lab Technician,15200.0,No,1,2,0.625,Medium
+E3463,Sales,Sales Manager,15000.0,No,1,2,0.625,Medium
+E3168,Research & Development,Manufacturing Director,19700.0,No,1,1,0.624,Medium
+E2860,Research & Development,Research Scientist,23600.0,No,2,3,0.623,Medium
+E3251,Research & Development,Manufacturing Director,37600.0,No,2,2,0.623,Medium
+E2217,Research & Development,Healthcare Rep,24200.0,Yes,4,1,0.623,Medium
+E3433,Research & Development,Research Scientist,40700.0,Yes,1,3,0.621,Medium
+E3288,Research & Development,Manufacturing Director,36700.0,Yes,2,2,0.621,Medium
+E2449,Sales,Sales Representative,22600.0,No,2,2,0.621,Medium
+E3324,Research & Development,Research Scientist,52500.0,No,1,3,0.617,Medium
+E2384,Sales,Sales Executive,15000.0,No,1,1,0.617,Medium
+E2620,Research & Development,Healthcare Rep,45400.0,Yes,4,0,0.615,Medium
+E2084,Research & Development,Manufacturing Director,15000.0,No,2,2,0.614,Medium
+E2023,Research & Development,Research Scientist,44800.0,Yes,4,2,0.613,Medium
+E2629,Research & Development,Lab Technician,16700.0,No,4,0,0.613,Medium
+E3133,Research & Development,Healthcare Rep,50300.0,Yes,3,0,0.613,Medium
+E2120,Research & Development,Research Scientist,17500.0,Yes,3,3,0.612,Medium
+E2458,Research & Development,Healthcare Rep,98900.0,Yes,3,1,0.611,Medium
+E2618,Sales,Sales Manager,27300.0,No,2,1,0.611,Medium
+E2914,Sales,Sales Manager,23700.0,Yes,3,3,0.61,Medium
+E2499,Sales,Sales Executive,42700.0,Yes,3,3,0.606,Medium
+E3178,Sales,Sales Representative,27800.0,No,2,5,0.605,Medium
+E2086,Sales,Sales Manager,41700.0,No,3,1,0.604,Medium
+E2557,Sales,Sales Representative,78900.0,Yes,4,0,0.604,Medium
+E2050,Research & Development,Healthcare Rep,16400.0,Yes,1,4,0.603,Medium
+E3265,Research & Development,Manufacturing Director,21900.0,Yes,4,1,0.599,Medium
+E2921,Sales,Sales Executive,17200.0,Yes,3,0,0.599,Medium
+E2971,Research & Development,Healthcare Rep,129400.0,Yes,1,2,0.597,Medium
+E2889,Research & Development,Healthcare Rep,22700.0,Yes,4,2,0.595,Medium
+E2911,Research & Development,Research Scientist,19000.0,No,1,2,0.595,Medium
+E2641,Sales,Sales Manager,54200.0,No,3,1,0.593,Medium
+E3223,Research & Development,Manufacturing Director,49800.0,No,1,0,0.593,Medium
+E2385,Research & Development,Manufacturing Director,32500.0,No,1,1,0.591,Medium
+E2570,Research & Development,Healthcare Rep,19700.0,No,3,1,0.591,Medium
+E3267,Research & Development,Research Scientist,40300.0,Yes,4,1,0.59,Medium
+E2258,Research & Development,Lab Technician,69100.0,No,1,2,0.59,Medium
+E2979,Research & Development,Manufacturing Director,29000.0,Yes,3,2,0.587,Medium
+E3022,Sales,Sales Manager,15000.0,No,3,1,0.587,Medium
+E2452,Sales,Sales Executive,22100.0,No,3,0,0.587,Medium
+E2368,Sales,Sales Executive,27600.0,Yes,4,1,0.586,Medium
+E2797,Research & Development,Research Scientist,53900.0,No,3,0,0.585,Medium
+E2117,Research & Development,Healthcare Rep,43300.0,Yes,4,2,0.585,Medium
+E2037,Research & Development,Lab Technician,74600.0,Yes,2,3,0.584,Medium
+E2433,Research & Development,Healthcare Rep,22500.0,No,2,3,0.582,Medium
+E2469,Research & Development,Research Scientist,22700.0,Yes,2,1,0.581,Medium
+E2103,Sales,Sales Representative,15000.0,No,2,2,0.581,Medium
+E3491,Research & Development,Lab Technician,15000.0,No,2,5,0.58,Medium
+E2904,Research & Development,Manufacturing Director,40300.0,Yes,2,3,0.58,Medium
+E3263,Sales,Sales Manager,25400.0,Yes,1,2,0.579,Medium
+E3174,Sales,Sales Executive,23100.0,No,2,0,0.579,Medium
+E3496,Sales,Sales Executive,31500.0,Yes,3,1,0.579,Medium
+E2923,Sales,Sales Executive,19500.0,Yes,1,2,0.579,Medium
+E2652,Sales,Sales Manager,15000.0,No,2,1,0.578,Medium
+E2265,Sales,Sales Executive,75400.0,Yes,2,4,0.577,Medium
+E2488,Research & Development,Manufacturing Director,46300.0,Yes,1,3,0.572,Medium
+E2798,Research & Development,Manufacturing Director,23900.0,No,2,1,0.571,Medium
+E2231,Research & Development,Research Scientist,19900.0,No,3,3,0.571,Medium
+E2150,Research & Development,Manufacturing Director,74800.0,No,3,0,0.571,Medium
+E2912,Research & Development,Manufacturing Director,41300.0,Yes,3,0,0.57,Medium
+E2277,Human Resources,Recruiter,15000.0,Yes,4,1,0.569,Medium
+E2992,Sales,Sales Executive,37900.0,No,3,2,0.569,Medium
+E2164,Sales,Sales Executive,15000.0,No,1,3,0.567,Medium
+E3107,Research & Development,Healthcare Rep,17900.0,No,1,1,0.567,Medium
+E2673,Sales,Sales Manager,31600.0,No,3,2,0.565,Medium
+E2241,Research & Development,Manufacturing Director,39600.0,No,2,2,0.565,Medium
+E2147,Research & Development,Lab Technician,15000.0,No,2,2,0.565,Medium
+E2603,Research & Development,Manufacturing Director,16600.0,Yes,3,0,0.565,Medium
+E2635,Human Resources,HR Executive,76900.0,Yes,3,1,0.563,Medium
+E2151,Research & Development,Research Scientist,70100.0,Yes,2,5,0.562,Medium
+E2088,Research & Development,Manufacturing Director,25000.0,No,2,1,0.561,Medium
+E3499,Research & Development,Manufacturing Director,49300.0,Yes,1,3,0.561,Medium
+E3249,Sales,Sales Executive,44500.0,No,1,0,0.56,Medium
+E2566,Research & Development,Healthcare Rep,77000.0,Yes,2,2,0.559,Medium
+E3200,Sales,Sales Manager,45700.0,No,1,0,0.559,Medium
+E2083,Research & Development,Lab Technician,47100.0,Yes,1,1,0.558,Medium
+E3012,Human Resources,HR Manager,28400.0,No,4,1,0.557,Medium
+E3274,Research & Development,Lab Technician,26100.0,No,1,0,0.557,Medium
+E3240,Research & Development,Lab Technician,16500.0,No,1,4,0.556,Medium
+E2851,Research & Development,Manufacturing Director,65600.0,Yes,3,1,0.556,Medium
+E3256,Research & Development,Research Scientist,99000.0,No,3,3,0.556,Medium
+E2047,Research & Development,Lab Technician,41300.0,No,4,0,0.555,Medium
+E2481,Research & Development,Healthcare Rep,48900.0,No,1,2,0.555,Medium
+E2174,Sales,Sales Representative,17500.0,No,4,2,0.554,Medium
+E3042,Sales,Sales Manager,30500.0,Yes,4,0,0.554,Medium
+E2144,Sales,Sales Manager,48700.0,No,2,0,0.553,Medium
+E3252,Sales,Sales Representative,23000.0,No,2,3,0.553,Medium
+E2360,Sales,Sales Executive,17700.0,No,3,4,0.552,Medium
+E3201,Research & Development,Research Scientist,41100.0,Yes,3,2,0.552,Medium
+E3232,Research & Development,Healthcare Rep,65000.0,Yes,2,1,0.551,Medium
+E2773,Research & Development,Research Scientist,15000.0,No,3,2,0.55,Medium
+E3231,Sales,Sales Representative,57600.0,Yes,3,0,0.55,Medium
+E2036,Sales,Sales Representative,15000.0,No,3,2,0.549,Medium
+E2830,Research & Development,Healthcare Rep,43900.0,No,2,1,0.549,Medium
+E2340,Research & Development,Lab Technician,28700.0,Yes,1,1,0.548,Medium
+E2186,Sales,Sales Manager,60500.0,Yes,2,5,0.547,Medium
+E2350,Research & Development,Lab Technician,45300.0,Yes,3,0,0.547,Medium
+E2396,Research & Development,Lab Technician,22200.0,Yes,2,1,0.547,Medium
+E3115,Research & Development,Manufacturing Director,15800.0,No,1,2,0.546,Medium
+E2182,Research & Development,Manufacturing Director,44400.0,No,4,0,0.542,Medium
+E2441,Research & Development,Lab Technician,21500.0,No,1,2,0.542,Medium
+E2582,Research & Development,Healthcare Rep,56300.0,No,3,1,0.541,Medium
+E3116,Sales,Sales Representative,36300.0,Yes,4,0,0.54,Medium
+E3248,Sales,Sales Manager,47400.0,No,1,1,0.54,Medium
+E2359,Sales,Sales Executive,36400.0,Yes,4,0,0.539,Medium
+E3050,Research & Development,Healthcare Rep,20600.0,Yes,1,1,0.538,Medium
+E2932,Research & Development,Research Scientist,21900.0,No,4,0,0.537,Medium
+E2910,Sales,Sales Executive,19500.0,No,2,0,0.535,Medium
+E3303,Research & Development,Lab Technician,20200.0,No,1,1,0.534,Medium
+E2507,Sales,Sales Executive,21300.0,No,2,1,0.534,Medium
+E3210,Research & Development,Research Scientist,26400.0,No,3,3,0.533,Medium
+E2820,Research & Development,Healthcare Rep,35800.0,No,2,3,0.53,Medium
+E3386,Research & Development,Manufacturing Director,51700.0,No,4,0,0.529,Medium
+E2864,Sales,Sales Representative,23400.0,No,4,2,0.529,Medium
+E2367,Research & Development,Lab Technician,16500.0,Yes,4,2,0.529,Medium
+E2571,Research & Development,Manufacturing Director,40600.0,Yes,1,1,0.529,Medium
+E3027,Research & Development,Healthcare Rep,35500.0,No,1,3,0.528,Medium
+E3026,Human Resources,HR Manager,65700.0,Yes,3,0,0.528,Medium
+E2803,Sales,Sales Executive,15000.0,No,2,2,0.528,Medium
+E2799,Research & Development,Healthcare Rep,100000.0,Yes,4,2,0.527,Medium
+E2067,Research & Development,Healthcare Rep,43700.0,No,1,5,0.525,Medium
+E2779,Sales,Sales Manager,44500.0,No,4,1,0.524,Medium
+E2434,Research & Development,Research Scientist,50000.0,No,3,2,0.523,Medium
+E2930,Sales,Sales Manager,17700.0,No,3,2,0.523,Medium
+E3383,Research & Development,Lab Technician,28500.0,No,2,1,0.522,Medium
+E2070,Sales,Sales Executive,77500.0,Yes,1,1,0.522,Medium
+E3044,Research & Development,Lab Technician,15000.0,No,3,2,0.521,Medium
+E3330,Research & Development,Lab Technician,24200.0,No,2,1,0.521,Medium
+E2741,Research & Development,Lab Technician,24800.0,No,2,1,0.521,Medium
+E3398,Research & Development,Manufacturing Director,43300.0,No,1,0,0.52,Medium
+E2813,Research & Development,Manufacturing Director,26000.0,No,3,0,0.519,Medium
+E3234,Sales,Sales Executive,17800.0,No,2,4,0.519,Medium
+E3484,Research & Development,Lab Technician,23500.0,No,1,3,0.516,Medium
+E2700,Sales,Sales Manager,45400.0,Yes,1,0,0.515,Medium
+E3396,Sales,Sales Executive,16700.0,No,3,1,0.514,Medium
+E3358,Research & Development,Research Scientist,34700.0,No,2,3,0.514,Medium
+E3260,Sales,Sales Manager,43800.0,Yes,3,1,0.513,Medium
+E3440,Human Resources,HR Executive,24200.0,No,4,2,0.512,Medium
+E3360,Research & Development,Research Scientist,17700.0,No,3,3,0.512,Medium
+E2982,Sales,Sales Representative,37300.0,Yes,4,0,0.511,Medium
+E2786,Research & Development,Lab Technician,74000.0,Yes,1,2,0.51,Medium
+E2853,Research & Development,Healthcare Rep,50200.0,Yes,3,3,0.509,Medium
+E2119,Research & Development,Healthcare Rep,48700.0,Yes,3,4,0.509,Medium
+E3259,Human Resources,HR Executive,48400.0,No,4,1,0.508,Medium
+E2824,Sales,Sales Executive,35100.0,No,2,3,0.508,Medium
+E2765,Sales,Sales Manager,15000.0,No,3,4,0.508,Medium
+E2349,Research & Development,Healthcare Rep,41600.0,No,4,1,0.508,Medium
+E2632,Research & Development,Manufacturing Director,53700.0,No,2,1,0.507,Medium
+E2080,Research & Development,Lab Technician,44200.0,No,2,0,0.507,Medium
+E3000,Sales,Sales Representative,16000.0,No,4,4,0.507,Medium
+E2465,Research & Development,Healthcare Rep,47000.0,No,2,1,0.506,Medium
+E2269,Research & Development,Lab Technician,64600.0,Yes,1,2,0.506,Medium
+E3467,Research & Development,Research Scientist,59300.0,Yes,4,2,0.505,Medium
+E2933,Research & Development,Research Scientist,15000.0,No,3,1,0.505,Medium
+E2412,Research & Development,Healthcare Rep,103300.0,No,1,2,0.504,Medium
+E2401,Sales,Sales Manager,46100.0,No,2,2,0.504,Medium
+E2639,Sales,Sales Executive,43500.0,No,1,1,0.502,Medium
+E2653,Sales,Sales Representative,49900.0,Yes,4,3,0.502,Medium
+E2018,Sales,Sales Executive,22700.0,No,4,2,0.502,Medium
+E3212,Research & Development,Research Scientist,16200.0,No,2,2,0.502,Medium
+E2527,Sales,Sales Representative,37000.0,No,3,0,0.501,Medium
+E2736,Research & Development,Manufacturing Director,23500.0,No,3,4,0.5,Medium
+E2324,Research & Development,Manufacturing Director,39000.0,No,4,1,0.5,Medium
+E2039,Research & Development,Lab Technician,23100.0,Yes,3,1,0.499,Medium
+E2939,Human Resources,HR Manager,68500.0,Yes,2,2,0.499,Medium
+E3202,Research & Development,Research Scientist,15800.0,No,3,2,0.499,Medium
+E3429,Research & Development,Lab Technician,18500.0,No,4,2,0.498,Medium
+E3361,Research & Development,Healthcare Rep,24200.0,Yes,3,2,0.498,Medium
+E3131,Sales,Sales Executive,17700.0,No,1,1,0.497,Medium
+E2541,Research & Development,Healthcare Rep,26000.0,No,1,1,0.497,Medium
+E3444,Research & Development,Research Scientist,47700.0,No,1,3,0.497,Medium
+E3343,Sales,Sales Manager,24900.0,No,4,0,0.495,Medium
+E2432,Research & Development,Healthcare Rep,37100.0,No,3,1,0.495,Medium
+E2898,Research & Development,Research Scientist,16500.0,No,3,3,0.495,Medium
+E2163,Research & Development,Research Scientist,26200.0,No,3,3,0.494,Medium
+E3451,Sales,Sales Representative,26900.0,No,1,1,0.494,Medium
+E2355,Research & Development,Healthcare Rep,72100.0,Yes,2,0,0.493,Medium
+E3436,Research & Development,Healthcare Rep,26000.0,Yes,3,1,0.492,Medium
+E3216,Research & Development,Healthcare Rep,23700.0,No,3,5,0.491,Medium
+E2542,Research & Development,Manufacturing Director,51000.0,Yes,1,0,0.491,Medium
+E3341,Sales,Sales Executive,63500.0,No,1,3,0.491,Medium
+E3245,Sales,Sales Executive,73100.0,Yes,1,4,0.49,Low
+E3443,Sales,Sales Executive,60100.0,Yes,4,0,0.483,Low
+E3415,Research & Development,Lab Technician,32900.0,No,3,2,0.482,Low
+E2504,Human Resources,HR Executive,25800.0,No,4,1,0.481,Low
+E2160,Research & Development,Research Scientist,66600.0,Yes,3,2,0.478,Low
+E2261,Sales,Sales Manager,51300.0,No,1,1,0.478,Low
+E3207,Research & Development,Manufacturing Director,32200.0,Yes,2,1,0.477,Low
+E2847,Research & Development,Lab Technician,32100.0,Yes,4,2,0.477,Low
+E2293,Sales,Sales Executive,15200.0,No,4,3,0.476,Low
+E3142,Research & Development,Lab Technician,40400.0,Yes,2,3,0.476,Low
+E2747,Sales,Sales Representative,47600.0,No,3,2,0.476,Low
+E2019,Research & Development,Healthcare Rep,15000.0,No,4,2,0.476,Low
+E2280,Research & Development,Research Scientist,68100.0,No,2,1,0.475,Low
+E2190,Research & Development,Manufacturing Director,74500.0,No,3,0,0.474,Low
+E2354,Sales,Sales Executive,16200.0,No,2,4,0.473,Low
+E2115,Research & Development,Research Scientist,22100.0,No,2,4,0.473,Low
+E2744,Sales,Sales Representative,39900.0,Yes,4,2,0.472,Low
+E3384,Sales,Sales Executive,22300.0,No,3,1,0.472,Low
+E3143,Research & Development,Manufacturing Director,49600.0,Yes,3,1,0.472,Low
+E2953,Research & Development,Healthcare Rep,41000.0,No,4,0,0.471,Low
+E3486,Sales,Sales Manager,67800.0,Yes,2,2,0.47,Low
+E2687,Research & Development,Manufacturing Director,23100.0,No,1,3,0.47,Low
+E2042,Research & Development,Lab Technician,26900.0,No,2,1,0.469,Low
+E2172,Research & Development,Manufacturing Director,17600.0,No,3,1,0.469,Low
+E3402,Research & Development,Lab Technician,66700.0,Yes,1,2,0.469,Low
+E2351,Sales,Sales Executive,27800.0,No,4,1,0.465,Low
+E2060,Research & Development,Manufacturing Director,38500.0,Yes,3,0,0.465,Low
+E2220,Human Resources,Recruiter,94000.0,Yes,1,1,0.465,Low
+E3406,Research & Development,Healthcare Rep,40900.0,No,3,2,0.465,Low
+E3056,Research & Development,Research Scientist,21200.0,No,3,1,0.465,Low
+E2586,Research & Development,Research Scientist,52300.0,No,4,4,0.465,Low
+E2863,Sales,Sales Representative,113600.0,Yes,3,2,0.464,Low
+E2131,Research & Development,Research Scientist,47400.0,No,4,1,0.463,Low
+E3208,Research & Development,Healthcare Rep,71000.0,No,1,3,0.463,Low
+E2922,Research & Development,Research Scientist,39600.0,No,3,3,0.461,Low
+E3461,Sales,Sales Manager,41900.0,No,2,2,0.46,Low
+E2745,Research & Development,Research Scientist,47200.0,Yes,4,0,0.459,Low
+E3295,Sales,Sales Manager,98700.0,No,1,0,0.459,Low
+E3092,Sales,Sales Manager,26600.0,No,4,1,0.454,Low
+E2497,Research & Development,Healthcare Rep,23500.0,No,3,0,0.454,Low
+E2943,Sales,Sales Manager,22600.0,Yes,4,3,0.453,Low
+E2703,Research & Development,Lab Technician,27100.0,Yes,2,1,0.452,Low
+E2100,Research & Development,Lab Technician,20500.0,No,1,2,0.452,Low
+E3344,Sales,Sales Representative,35000.0,No,3,1,0.452,Low
+E2585,Sales,Sales Representative,46600.0,No,3,2,0.45,Low
+E3105,Research & Development,Healthcare Rep,40000.0,No,2,2,0.45,Low
+E2630,Sales,Sales Representative,15100.0,Yes,4,3,0.45,Low
+E3430,Research & Development,Research Scientist,69100.0,No,2,2,0.45,Low
+E3286,Sales,Sales Representative,74100.0,Yes,1,1,0.45,Low
+E2937,Sales,Sales Representative,16900.0,No,1,1,0.449,Low
+E2066,Research & Development,Research Scientist,17000.0,No,4,6,0.449,Low
+E2519,Human Resources,Recruiter,45200.0,Yes,4,3,0.449,Low
+E3226,Sales,Sales Executive,15000.0,No,1,1,0.449,Low
+E2945,Research & Development,Manufacturing Director,15000.0,No,2,3,0.448,Low
+E2521,Human Resources,Recruiter,22600.0,Yes,3,1,0.448,Low
+E2714,Research & Development,Healthcare Rep,41200.0,No,3,6,0.447,Low
+E2724,Sales,Sales Representative,28400.0,No,4,1,0.446,Low
+E2806,Research & Development,Manufacturing Director,46300.0,Yes,3,2,0.446,Low
+E3150,Research & Development,Research Scientist,50500.0,No,1,0,0.445,Low
+E2944,Sales,Sales Executive,96500.0,Yes,2,0,0.445,Low
+E3452,Research & Development,Research Scientist,26800.0,No,3,0,0.444,Low
+E3459,Research & Development,Manufacturing Director,17100.0,Yes,4,0,0.443,Low
+E2095,Sales,Sales Representative,64700.0,No,1,1,0.443,Low
+E2810,Research & Development,Healthcare Rep,44000.0,No,2,2,0.441,Low
+E2839,Research & Development,Manufacturing Director,52000.0,No,1,0,0.441,Low
+E2713,Sales,Sales Manager,27900.0,Yes,4,0,0.44,Low
+E2079,Research & Development,Manufacturing Director,23600.0,No,3,2,0.44,Low
+E2949,Research & Development,Research Scientist,46300.0,No,1,2,0.439,Low
+E3078,Research & Development,Research Scientist,47100.0,No,3,2,0.438,Low
+E3197,Research & Development,Manufacturing Director,44100.0,No,2,3,0.437,Low
+E3209,Research & Development,Research Scientist,48100.0,No,3,2,0.437,Low
+E2856,Research & Development,Healthcare Rep,41800.0,Yes,4,2,0.437,Low
+E2178,Research & Development,Healthcare Rep,73100.0,Yes,1,1,0.436,Low
+E2337,Human Resources,HR Manager,26100.0,No,4,1,0.436,Low
+E2075,Sales,Sales Manager,27600.0,No,3,1,0.436,Low
+E2598,Research & Development,Healthcare Rep,16800.0,Yes,3,1,0.436,Low
+E2646,Sales,Sales Executive,49900.0,No,3,1,0.435,Low
+E3073,Research & Development,Lab Technician,52400.0,No,3,0,0.434,Low
+E3176,Sales,Sales Representative,26200.0,Yes,4,1,0.431,Low
+E3301,Research & Development,Healthcare Rep,15700.0,No,3,1,0.431,Low
+E3246,Research & Development,Research Scientist,69800.0,No,1,1,0.431,Low
+E3144,Research & Development,Lab Technician,18900.0,No,3,3,0.43,Low
+E2415,Research & Development,Healthcare Rep,38100.0,No,1,1,0.429,Low
+E2440,Human Resources,HR Executive,67300.0,No,3,1,0.428,Low
+E3173,Research & Development,Lab Technician,20900.0,No,4,1,0.428,Low
+E2435,Sales,Sales Executive,26100.0,No,4,2,0.428,Low
+E3141,Research & Development,Lab Technician,24200.0,No,4,0,0.428,Low
+E3082,Research & Development,Research Scientist,20400.0,No,2,3,0.427,Low
+E3130,Research & Development,Healthcare Rep,48700.0,Yes,4,0,0.427,Low
+E2438,Research & Development,Manufacturing Director,53300.0,Yes,3,0,0.426,Low
+E2055,Research & Development,Lab Technician,44800.0,Yes,3,2,0.425,Low
+E2812,Research & Development,Research Scientist,28100.0,No,3,1,0.425,Low
+E2978,Research & Development,Manufacturing Director,99000.0,Yes,2,1,0.424,Low
+E2246,Research & Development,Research Scientist,21900.0,No,1,4,0.422,Low
+E2397,Research & Development,Research Scientist,41700.0,No,4,0,0.422,Low
+E2405,Research & Development,Healthcare Rep,104200.0,Yes,2,1,0.421,Low
+E3299,Research & Development,Manufacturing Director,51500.0,No,1,1,0.421,Low
+E3199,Sales,Sales Executive,26800.0,No,2,0,0.421,Low
+E2078,Research & Development,Healthcare Rep,29500.0,Yes,3,2,0.42,Low
+E2331,Research & Development,Healthcare Rep,53100.0,No,3,3,0.42,Low
+E2129,Research & Development,Lab Technician,28000.0,No,3,1,0.42,Low
+E2369,Research & Development,Lab Technician,71400.0,Yes,4,3,0.419,Low
+E2256,Research & Development,Manufacturing Director,24500.0,No,3,0,0.419,Low
+E2606,Research & Development,Healthcare Rep,67100.0,No,2,1,0.418,Low
+E3169,Research & Development,Research Scientist,52100.0,No,2,5,0.417,Low
+E3238,Human Resources,Recruiter,15000.0,No,4,2,0.417,Low
+E3229,Sales,Sales Representative,69600.0,Yes,1,4,0.416,Low
+E3198,Research & Development,Lab Technician,100500.0,Yes,1,3,0.415,Low
+E3002,Research & Development,Manufacturing Director,39500.0,No,2,1,0.415,Low
+E3123,Research & Development,Research Scientist,54400.0,No,1,1,0.415,Low
+E3465,Research & Development,Manufacturing Director,18900.0,No,3,2,0.414,Low
+E3151,Research & Development,Manufacturing Director,52600.0,No,2,4,0.414,Low
+E3424,Human Resources,HR Executive,28600.0,No,4,4,0.413,Low
+E2694,Research & Development,Lab Technician,16100.0,No,1,0,0.413,Low
+E2073,Research & Development,Research Scientist,45700.0,No,3,0,0.413,Low
+E2601,Research & Development,Research Scientist,27200.0,Yes,4,1,0.413,Low
+E2215,Research & Development,Lab Technician,33500.0,Yes,4,0,0.413,Low
+E3222,Research & Development,Lab Technician,61200.0,No,1,1,0.412,Low
+E3126,Sales,Sales Executive,47500.0,Yes,4,1,0.412,Low
+E3180,Sales,Sales Manager,75500.0,No,2,3,0.41,Low
+E3188,Research & Development,Healthcare Rep,42900.0,No,1,1,0.41,Low
+E2733,Sales,Sales Representative,18100.0,No,3,4,0.41,Low
+E2892,Research & Development,Manufacturing Director,29600.0,No,3,0,0.408,Low
+E2273,Research & Development,Lab Technician,42000.0,No,2,2,0.407,Low
+E2484,Research & Development,Healthcare Rep,29300.0,No,3,2,0.406,Low
+E3124,Research & Development,Manufacturing Director,31000.0,Yes,2,1,0.406,Low
+E2651,Research & Development,Lab Technician,17500.0,No,2,0,0.405,Low
+E2130,Sales,Sales Representative,43800.0,No,3,1,0.405,Low
+E3085,Research & Development,Manufacturing Director,22100.0,Yes,4,1,0.404,Low
+E2466,Research & Development,Lab Technician,20200.0,No,4,0,0.402,Low
+E2755,Research & Development,Healthcare Rep,48900.0,Yes,2,0,0.402,Low
+E2008,Human Resources,HR Executive,87300.0,No,1,1,0.401,Low
+E2946,Research & Development,Healthcare Rep,15000.0,No,4,2,0.401,Low
+E2516,Sales,Sales Representative,15000.0,No,4,0,0.401,Low
+E2588,Research & Development,Healthcare Rep,23500.0,No,4,0,0.4,Low
+E3492,Research & Development,Research Scientist,25400.0,No,1,2,0.399,Low
+E2328,Research & Development,Manufacturing Director,23000.0,No,4,2,0.399,Low
+E2584,Research & Development,Healthcare Rep,26400.0,No,4,3,0.399,Low
+E3139,Sales,Sales Representative,74500.0,No,4,2,0.399,Low
+E2255,Research & Development,Research Scientist,27700.0,No,3,2,0.398,Low
+E3018,Research & Development,Manufacturing Director,21100.0,No,2,3,0.398,Low
+E3072,Research & Development,Manufacturing Director,42900.0,Yes,2,2,0.398,Low
+E2347,Research & Development,Lab Technician,15000.0,No,4,2,0.398,Low
+E3059,Research & Development,Healthcare Rep,39200.0,No,2,0,0.397,Low
+E2253,Research & Development,Research Scientist,24100.0,No,4,1,0.396,Low
+E2565,Human Resources,HR Manager,25200.0,No,4,3,0.396,Low
+E3392,Research & Development,Manufacturing Director,17900.0,No,2,3,0.396,Low
+E3342,Research & Development,Lab Technician,29800.0,No,2,1,0.396,Low
+E2515,Sales,Sales Executive,42700.0,Yes,3,0,0.395,Low
+E3328,Research & Development,Healthcare Rep,41100.0,No,3,2,0.394,Low
+E2429,Sales,Sales Executive,48600.0,No,3,3,0.394,Low
+E3306,Research & Development,Manufacturing Director,45400.0,No,1,1,0.394,Low
+E2001,Research & Development,Manufacturing Director,15000.0,No,4,1,0.392,Low
+E2425,Human Resources,HR Executive,62900.0,No,2,3,0.392,Low
+E2681,Sales,Sales Representative,25800.0,No,4,3,0.392,Low
+E2511,Research & Development,Healthcare Rep,66100.0,No,1,1,0.392,Low
+E2210,Research & Development,Lab Technician,24800.0,No,2,0,0.392,Low
+E2123,Sales,Sales Representative,47600.0,No,1,0,0.391,Low
+E2867,Sales,Sales Executive,26600.0,No,4,3,0.391,Low
+E2111,Research & Development,Lab Technician,42400.0,No,4,2,0.39,Low
+E3064,Research & Development,Manufacturing Director,42700.0,No,1,0,0.389,Low
+E2876,Research & Development,Lab Technician,21400.0,Yes,4,1,0.389,Low
+E2829,Sales,Sales Manager,93300.0,Yes,3,2,0.389,Low
+E2657,Sales,Sales Manager,52300.0,No,3,3,0.388,Low
+E3033,Research & Development,Lab Technician,39500.0,No,1,1,0.388,Low
+E2436,Research & Development,Manufacturing Director,23500.0,No,3,2,0.387,Low
+E2192,Research & Development,Manufacturing Director,42800.0,No,2,2,0.387,Low
+E2660,Research & Development,Research Scientist,38600.0,No,4,0,0.387,Low
+E2884,Research & Development,Manufacturing Director,21900.0,Yes,4,2,0.386,Low
+E2858,Research & Development,Lab Technician,39200.0,No,4,3,0.385,Low
+E2307,Research & Development,Manufacturing Director,15000.0,Yes,4,0,0.385,Low
+E2695,Research & Development,Lab Technician,24300.0,No,2,1,0.384,Low
+E2783,Research & Development,Healthcare Rep,23600.0,Yes,2,2,0.383,Low
+E2021,Research & Development,Research Scientist,43800.0,No,1,1,0.382,Low
+E2551,Research & Development,Lab Technician,30800.0,Yes,3,5,0.382,Low
+E2784,Research & Development,Healthcare Rep,59200.0,No,3,2,0.382,Low
+E2198,Research & Development,Manufacturing Director,69300.0,No,2,0,0.382,Low
+E3403,Research & Development,Lab Technician,29400.0,Yes,3,1,0.382,Low
+E2400,Research & Development,Manufacturing Director,25300.0,No,1,2,0.382,Low
+E3441,Research & Development,Manufacturing Director,66500.0,Yes,1,0,0.381,Low
+E2222,Research & Development,Manufacturing Director,43900.0,No,1,2,0.38,Low
+E2315,Sales,Sales Representative,22800.0,No,2,0,0.38,Low
+E3276,Research & Development,Research Scientist,41000.0,No,3,1,0.38,Low
+E3189,Sales,Sales Executive,46000.0,No,1,0,0.38,Low
+E2003,Research & Development,Lab Technician,71300.0,No,3,1,0.379,Low
+E3175,Sales,Sales Executive,71300.0,No,2,3,0.378,Low
+E2375,Research & Development,Healthcare Rep,49900.0,No,4,4,0.377,Low
+E2514,Research & Development,Research Scientist,15000.0,No,3,0,0.377,Low
+E3213,Sales,Sales Executive,35400.0,No,3,1,0.377,Low
+E2139,Sales,Sales Representative,75000.0,No,3,2,0.377,Low
+E2101,Research & Development,Research Scientist,41000.0,No,2,1,0.376,Low
+E3388,Sales,Sales Executive,17500.0,No,4,3,0.375,Low
+E3086,Sales,Sales Executive,35400.0,No,3,1,0.375,Low
+E3296,Research & Development,Lab Technician,37800.0,No,3,0,0.375,Low
+E2952,Research & Development,Healthcare Rep,67900.0,No,1,3,0.375,Low
+E2126,Research & Development,Healthcare Rep,21000.0,No,3,2,0.374,Low
+E2159,Sales,Sales Executive,19700.0,No,1,0,0.373,Low
+E2091,Sales,Sales Executive,48300.0,No,3,1,0.373,Low
+E2526,Research & Development,Healthcare Rep,25000.0,No,4,1,0.373,Low
+E2959,Sales,Sales Manager,17300.0,No,1,1,0.373,Low
+E3005,Sales,Sales Manager,43300.0,Yes,2,3,0.373,Low
+E2132,Research & Development,Lab Technician,17400.0,No,3,1,0.372,Low
+E3315,Research & Development,Research Scientist,66900.0,No,2,0,0.371,Low
+E3375,Research & Development,Lab Technician,24000.0,No,3,5,0.371,Low
+E3395,Research & Development,Manufacturing Director,18200.0,No,3,1,0.371,Low
+E3460,Human Resources,HR Executive,50300.0,No,4,2,0.369,Low
+E2052,Research & Development,Healthcare Rep,44200.0,No,2,1,0.369,Low
+E2554,Research & Development,Manufacturing Director,55200.0,Yes,1,2,0.367,Low
+E2104,Sales,Sales Representative,27200.0,No,2,1,0.367,Low
+E2802,Research & Development,Healthcare Rep,27900.0,No,2,2,0.366,Low
+E3264,Research & Development,Manufacturing Director,46900.0,Yes,3,1,0.366,Low
+E2395,Sales,Sales Executive,73000.0,No,2,1,0.365,Low
+E2596,Sales,Sales Manager,15000.0,No,2,2,0.365,Low
+E3327,Research & Development,Lab Technician,44800.0,No,2,4,0.364,Low
+E3438,Human Resources,HR Executive,42000.0,No,4,3,0.364,Low
+E2381,Research & Development,Manufacturing Director,15000.0,No,4,1,0.363,Low
+E2513,Research & Development,Research Scientist,20500.0,No,3,1,0.363,Low
+E2322,Research & Development,Healthcare Rep,56100.0,No,2,1,0.362,Low
+E2645,Research & Development,Lab Technician,39500.0,Yes,2,2,0.362,Low
+E2701,Research & Development,Lab Technician,41800.0,No,2,1,0.361,Low
+E2323,Research & Development,Manufacturing Director,32400.0,No,3,3,0.361,Low
+E2956,Sales,Sales Representative,15000.0,No,2,2,0.361,Low
+E2016,Sales,Sales Manager,75200.0,Yes,3,2,0.361,Low
+E3023,Sales,Sales Executive,19500.0,Yes,3,3,0.36,Low
+E2658,Research & Development,Healthcare Rep,40100.0,No,2,1,0.359,Low
+E2677,Sales,Sales Representative,19200.0,No,2,2,0.359,Low
+E3357,Research & Development,Lab Technician,16400.0,No,3,1,0.359,Low
+E2450,Sales,Sales Manager,38100.0,Yes,4,0,0.358,Low
+E2762,Research & Development,Manufacturing Director,93700.0,Yes,1,1,0.357,Low
+E3378,Sales,Sales Manager,117100.0,Yes,1,1,0.356,Low
+E2421,Sales,Sales Manager,15000.0,No,1,0,0.356,Low
+E3493,Sales,Sales Representative,40600.0,No,3,2,0.355,Low
+E3045,Sales,Sales Representative,34400.0,No,3,2,0.354,Low
+E3389,Sales,Sales Representative,49200.0,No,4,1,0.354,Low
+E3457,Research & Development,Healthcare Rep,22800.0,No,3,0,0.353,Low
+E3294,Research & Development,Manufacturing Director,45600.0,No,2,2,0.352,Low
+E2576,Sales,Sales Executive,39900.0,No,1,4,0.352,Low
+E2181,Sales,Sales Executive,113300.0,No,4,2,0.351,Low
+E2423,Sales,Sales Executive,40900.0,No,1,1,0.351,Low
+E2453,Research & Development,Manufacturing Director,21000.0,No,4,3,0.351,Low
+E3066,Research & Development,Research Scientist,35700.0,No,3,0,0.35,Low
+E3037,Research & Development,Manufacturing Director,68900.0,No,2,1,0.349,Low
+E2894,Research & Development,Lab Technician,23200.0,No,1,1,0.349,Low
+E2925,Research & Development,Research Scientist,24100.0,No,1,1,0.349,Low
+E2028,Sales,Sales Executive,67000.0,Yes,4,4,0.348,Low
+E2468,Research & Development,Research Scientist,49300.0,No,2,3,0.348,Low
+E2896,Research & Development,Manufacturing Director,100800.0,Yes,1,2,0.348,Low
+E3003,Research & Development,Manufacturing Director,15700.0,No,4,0,0.348,Low
+E3453,Research & Development,Manufacturing Director,21500.0,No,3,1,0.347,Low
+E3122,Research & Development,Healthcare Rep,15000.0,No,1,3,0.347,Low
+E2676,Research & Development,Healthcare Rep,15000.0,No,4,2,0.347,Low
+E2257,Research & Development,Lab Technician,50500.0,Yes,1,1,0.346,Low
+E2578,Sales,Sales Manager,46500.0,No,3,1,0.345,Low
+E2572,Research & Development,Lab Technician,39100.0,No,2,0,0.344,Low
+E2090,Research & Development,Manufacturing Director,84800.0,Yes,3,1,0.343,Low
+E2663,Research & Development,Lab Technician,42900.0,No,3,1,0.342,Low
+E3423,Research & Development,Lab Technician,70100.0,No,4,0,0.342,Low
+E2191,Research & Development,Healthcare Rep,29800.0,No,3,0,0.342,Low
+E2371,Research & Development,Lab Technician,51100.0,No,1,5,0.342,Low
+E2148,Sales,Sales Representative,45600.0,No,4,3,0.341,Low
+E3160,Sales,Sales Representative,43300.0,No,4,3,0.341,Low
+E2284,Research & Development,Lab Technician,19300.0,No,1,4,0.34,Low
+E2498,Sales,Sales Manager,40100.0,No,4,4,0.34,Low
+E3479,Research & Development,Lab Technician,18900.0,No,2,1,0.339,Low
+E2826,Research & Development,Healthcare Rep,69300.0,Yes,3,1,0.339,Low
+E2133,Research & Development,Lab Technician,49500.0,No,1,1,0.339,Low
+E3159,Sales,Sales Representative,88800.0,Yes,2,3,0.338,Low
+E2611,Research & Development,Healthcare Rep,36500.0,No,3,3,0.338,Low
+E2843,Research & Development,Healthcare Rep,93700.0,No,4,0,0.337,Low
+E2044,Sales,Sales Representative,116200.0,Yes,4,1,0.336,Low
+E2543,Research & Development,Manufacturing Director,58900.0,Yes,2,3,0.336,Low
+E2196,Research & Development,Lab Technician,15000.0,Yes,4,0,0.336,Low
+E2352,Research & Development,Lab Technician,50300.0,No,2,2,0.336,Low
+E2634,Research & Development,Research Scientist,44000.0,No,3,1,0.336,Low
+E3140,Sales,Sales Representative,40300.0,No,1,3,0.334,Low
+E3164,Research & Development,Lab Technician,112400.0,No,3,6,0.334,Low
+E2341,Research & Development,Manufacturing Director,60700.0,Yes,4,4,0.333,Low
+E2122,Research & Development,Manufacturing Director,52100.0,No,1,0,0.333,Low
+E2106,Research & Development,Manufacturing Director,44800.0,No,3,3,0.333,Low
+E2915,Research & Development,Healthcare Rep,103400.0,No,1,0,0.331,Low
+E2233,Sales,Sales Manager,28000.0,No,2,1,0.331,Low
+E2251,Sales,Sales Executive,74400.0,No,2,1,0.331,Low
+E2431,Research & Development,Healthcare Rep,53800.0,No,4,1,0.329,Low
+E3101,Sales,Sales Manager,49000.0,No,4,1,0.329,Low
+E2009,Sales,Sales Manager,41700.0,No,4,0,0.328,Low
+E2346,Sales,Sales Executive,43600.0,No,2,2,0.328,Low
+E2379,Research & Development,Lab Technician,20600.0,Yes,3,1,0.327,Low
+E2393,Sales,Sales Representative,38000.0,No,2,6,0.327,Low
+E2184,Sales,Sales Manager,83900.0,Yes,2,1,0.326,Low
+E2483,Research & Development,Research Scientist,16500.0,No,4,0,0.326,Low
+E2404,Research & Development,Lab Technician,49600.0,No,2,3,0.326,Low
+E3434,Research & Development,Healthcare Rep,39400.0,No,3,1,0.325,Low
+E3352,Sales,Sales Manager,50800.0,No,4,1,0.325,Low
+E2298,Research & Development,Lab Technician,46400.0,No,3,3,0.325,Low
+E2239,Research & Development,Healthcare Rep,47300.0,No,1,1,0.325,Low
+E2616,Research & Development,Healthcare Rep,17600.0,Yes,3,3,0.325,Low
+E2356,Sales,Sales Manager,53000.0,No,3,2,0.324,Low
+E2970,Sales,Sales Manager,34800.0,No,4,3,0.324,Low
+E3170,Sales,Sales Manager,46600.0,No,2,3,0.324,Low
+E2076,Research & Development,Manufacturing Director,44500.0,Yes,1,0,0.323,Low
+E2852,Sales,Sales Executive,46700.0,No,3,1,0.323,Low
+E2057,Research & Development,Manufacturing Director,94800.0,No,1,1,0.323,Low
+E2072,Research & Development,Healthcare Rep,79900.0,No,1,1,0.322,Low
+E2249,Sales,Sales Representative,38400.0,No,1,2,0.322,Low
+E2414,Research & Development,Manufacturing Director,34900.0,No,1,2,0.322,Low
+E3425,Research & Development,Manufacturing Director,95300.0,Yes,1,2,0.322,Low
+E2361,Research & Development,Lab Technician,40800.0,No,1,3,0.321,Low
+E3480,Sales,Sales Representative,58400.0,No,3,0,0.321,Low
+E2197,Sales,Sales Representative,40600.0,Yes,4,2,0.321,Low
+E2301,Sales,Sales Representative,46500.0,No,2,2,0.321,Low
+E2173,Sales,Sales Manager,48300.0,No,4,0,0.321,Low
+E3290,Research & Development,Lab Technician,65700.0,No,2,1,0.32,Low
+E2219,Research & Development,Research Scientist,34200.0,No,4,2,0.319,Low
+E2183,Research & Development,Research Scientist,45300.0,No,4,2,0.319,Low
+E3262,Sales,Sales Manager,26100.0,No,3,3,0.319,Low
+E3069,Research & Development,Healthcare Rep,19400.0,No,4,3,0.319,Low
+E3244,Sales,Sales Manager,68400.0,No,2,3,0.318,Low
+E3417,Research & Development,Healthcare Rep,66100.0,No,3,4,0.318,Low
+E2782,Sales,Sales Representative,43400.0,No,2,3,0.316,Low
+E2227,Research & Development,Manufacturing Director,36500.0,Yes,4,2,0.316,Low
+E3464,Research & Development,Lab Technician,34700.0,No,4,2,0.315,Low
+E2230,Sales,Sales Representative,25100.0,No,4,2,0.315,Low
+E2138,Sales,Sales Executive,50700.0,No,4,2,0.314,Low
+E2552,Research & Development,Lab Technician,28500.0,No,2,1,0.314,Low
+E2594,Research & Development,Healthcare Rep,64800.0,No,2,3,0.313,Low
+E2866,Sales,Sales Representative,35200.0,No,3,3,0.313,Low
+E2678,Research & Development,Lab Technician,46500.0,No,2,0,0.313,Low
+E3110,Sales,Sales Representative,63100.0,No,4,1,0.313,Low
+E3346,Research & Development,Manufacturing Director,41000.0,No,1,1,0.313,Low
+E3347,Research & Development,Lab Technician,15000.0,No,4,4,0.312,Low
+E2698,Research & Development,Research Scientist,35300.0,No,3,2,0.312,Low
+E3462,Research & Development,Healthcare Rep,45700.0,No,2,2,0.311,Low
+E2545,Research & Development,Manufacturing Director,69000.0,No,2,3,0.311,Low
+E2419,Research & Development,Lab Technician,66700.0,No,1,2,0.31,Low
+E2619,Research & Development,Research Scientist,52900.0,No,2,2,0.309,Low
+E3270,Research & Development,Manufacturing Director,27400.0,No,3,1,0.309,Low
+E2272,Sales,Sales Manager,75700.0,No,3,0,0.309,Low
+E3356,Research & Development,Lab Technician,48200.0,No,3,2,0.309,Low
+E3153,Sales,Sales Manager,81500.0,No,1,2,0.308,Low
+E2874,Research & Development,Research Scientist,53300.0,No,3,2,0.308,Low
+E3196,Research & Development,Manufacturing Director,55900.0,No,3,3,0.308,Low
+E2161,Sales,Sales Manager,69600.0,No,2,3,0.307,Low
+E2179,Sales,Sales Manager,35200.0,No,2,0,0.307,Low
+E2927,Research & Development,Lab Technician,70000.0,No,1,0,0.306,Low
+E2712,Sales,Sales Manager,25900.0,No,2,0,0.305,Low
+E2622,Research & Development,Lab Technician,96500.0,No,3,2,0.305,Low
+E2010,Research & Development,Research Scientist,25400.0,No,2,1,0.304,Low
+E2216,Research & Development,Healthcare Rep,22300.0,No,3,3,0.303,Low
+E2555,Sales,Sales Representative,21700.0,No,2,3,0.302,Low
+E2302,Research & Development,Manufacturing Director,38700.0,No,3,2,0.301,Low
+E3268,Research & Development,Lab Technician,44000.0,No,2,2,0.301,Low
+E2567,Research & Development,Healthcare Rep,75100.0,No,2,2,0.301,Low
+E2013,Research & Development,Research Scientist,52200.0,No,1,1,0.301,Low
+E2989,Research & Development,Lab Technician,21500.0,No,1,0,0.3,Low
+E2716,Sales,Sales Manager,15000.0,No,2,2,0.3,Low
+E3103,Sales,Sales Executive,65800.0,Yes,4,2,0.3,Low
+E2263,Research & Development,Manufacturing Director,24400.0,No,4,1,0.299,Low
+E3171,Research & Development,Manufacturing Director,43700.0,No,4,1,0.299,Low
+E2025,Research & Development,Manufacturing Director,15000.0,No,4,1,0.298,Low
+E3498,Sales,Sales Manager,44900.0,No,3,2,0.297,Low
+E2854,Research & Development,Research Scientist,76000.0,No,2,2,0.297,Low
+E2702,Sales,Sales Executive,41600.0,No,3,4,0.296,Low
+E2817,Research & Development,Lab Technician,46500.0,No,4,1,0.295,Low
+E2509,Research & Development,Lab Technician,20300.0,No,1,0,0.295,Low
+E3369,Sales,Sales Executive,66500.0,No,3,0,0.295,Low
+E2737,Research & Development,Research Scientist,44100.0,No,3,2,0.294,Low
+E2666,Research & Development,Healthcare Rep,115800.0,No,3,0,0.294,Low
+E3132,Sales,Sales Representative,22800.0,No,3,2,0.294,Low
+E2512,Research & Development,Healthcare Rep,89700.0,No,4,3,0.294,Low
+E2152,Research & Development,Healthcare Rep,33900.0,No,3,5,0.293,Low
+E2141,Research & Development,Manufacturing Director,15000.0,Yes,4,2,0.292,Low
+E3426,Human Resources,Recruiter,55200.0,No,1,1,0.292,Low
+E3271,Research & Development,Manufacturing Director,21000.0,No,4,4,0.291,Low
+E2199,Sales,Sales Representative,35900.0,No,3,0,0.291,Low
+E3331,Research & Development,Lab Technician,37800.0,No,3,1,0.289,Low
+E2621,Research & Development,Research Scientist,71300.0,No,2,1,0.289,Low
+E2485,Research & Development,Healthcare Rep,50200.0,No,4,1,0.289,Low
+E3145,Research & Development,Lab Technician,43900.0,No,3,1,0.289,Low
+E2649,Research & Development,Research Scientist,74000.0,No,3,2,0.288,Low
+E3215,Research & Development,Lab Technician,22300.0,No,4,1,0.288,Low
+E2342,Sales,Sales Executive,16000.0,No,3,0,0.288,Low
+E2602,Research & Development,Manufacturing Director,15000.0,Yes,4,1,0.288,Low
+E2667,Research & Development,Research Scientist,41000.0,No,2,2,0.287,Low
+E3400,Sales,Sales Executive,36000.0,No,2,1,0.287,Low
+E2206,Research & Development,Manufacturing Director,41200.0,No,3,0,0.287,Low
+E2836,Sales,Sales Representative,67800.0,No,4,2,0.287,Low
+E3165,Research & Development,Research Scientist,17000.0,No,4,1,0.287,Low
+E2648,Sales,Sales Representative,26400.0,No,3,1,0.286,Low
+E2710,Research & Development,Manufacturing Director,50300.0,No,2,1,0.286,Low
+E2271,Research & Development,Research Scientist,19900.0,No,4,0,0.285,Low
+E3374,Research & Development,Lab Technician,38200.0,No,4,3,0.285,Low
+E3409,Research & Development,Research Scientist,15800.0,No,3,2,0.285,Low
+E2718,Sales,Sales Executive,43600.0,No,3,4,0.285,Low
+E2553,Human Resources,HR Executive,115200.0,Yes,2,0,0.284,Low
+E3385,Research & Development,Lab Technician,52500.0,Yes,4,1,0.284,Low
+E2316,Research & Development,Healthcare Rep,28500.0,No,4,1,0.283,Low
+E3186,Research & Development,Manufacturing Director,21200.0,Yes,4,1,0.283,Low
+E2418,Sales,Sales Representative,41100.0,No,4,0,0.283,Low
+E2378,Research & Development,Healthcare Rep,15000.0,No,3,0,0.283,Low
+E3313,Research & Development,Lab Technician,26200.0,No,3,2,0.283,Low
+E2869,Research & Development,Manufacturing Director,95100.0,Yes,1,2,0.283,Low
+E2064,Sales,Sales Manager,41700.0,No,1,4,0.282,Low
+E3235,Human Resources,Recruiter,54700.0,Yes,3,1,0.282,Low
+E2872,Sales,Sales Executive,39400.0,No,4,1,0.282,Low
+E3096,Research & Development,Research Scientist,77700.0,No,3,4,0.281,Low
+E2153,Research & Development,Lab Technician,40000.0,No,2,1,0.281,Low
+E2544,Sales,Sales Representative,58500.0,No,4,3,0.281,Low
+E3119,Sales,Sales Representative,60700.0,No,3,0,0.281,Low
+E2275,Research & Development,Manufacturing Director,48600.0,No,1,1,0.281,Low
+E2928,Research & Development,Research Scientist,21700.0,No,3,1,0.281,Low
+E2613,Research & Development,Healthcare Rep,72300.0,No,2,0,0.28,Low
+E2753,Research & Development,Manufacturing Director,50900.0,No,3,2,0.28,Low
+E3377,Research & Development,Manufacturing Director,15000.0,No,1,0,0.28,Low
+E2156,Research & Development,Lab Technician,69700.0,No,2,0,0.278,Low
+E2579,Human Resources,Recruiter,18500.0,No,3,2,0.278,Low
+E3321,Research & Development,Healthcare Rep,70500.0,No,4,2,0.277,Low
+E2225,Sales,Sales Representative,54000.0,No,4,2,0.277,Low
+E2092,Sales,Sales Representative,32600.0,No,3,4,0.277,Low
+E2661,Research & Development,Manufacturing Director,26100.0,No,4,2,0.277,Low
+E3062,Sales,Sales Representative,18900.0,No,4,2,0.276,Low
+E3337,Research & Development,Lab Technician,87600.0,No,3,3,0.275,Low
+E2715,Research & Development,Healthcare Rep,40000.0,No,3,2,0.275,Low
+E3154,Sales,Sales Representative,121400.0,Yes,2,2,0.274,Low
+E3099,Research & Development,Healthcare Rep,20700.0,No,2,1,0.274,Low
+E2306,Research & Development,Research Scientist,41700.0,No,3,1,0.273,Low
+E3015,Research & Development,Manufacturing Director,50800.0,No,4,1,0.273,Low
+E2590,Research & Development,Manufacturing Director,67200.0,No,3,2,0.273,Low
+E2916,Sales,Sales Representative,40700.0,No,4,1,0.273,Low
+E3257,Research & Development,Lab Technician,49300.0,No,4,2,0.272,Low
+E2991,Research & Development,Research Scientist,53200.0,No,2,1,0.271,Low
+E2731,Research & Development,Research Scientist,71800.0,No,4,1,0.271,Low
+E3166,Human Resources,HR Executive,31000.0,No,1,3,0.271,Low
+E2659,Research & Development,Healthcare Rep,122200.0,Yes,4,1,0.27,Low
+E2841,Human Resources,Recruiter,43500.0,No,1,5,0.27,Low
+E2202,Sales,Sales Manager,41900.0,No,3,4,0.268,Low
+E2518,Sales,Sales Manager,50300.0,No,2,1,0.267,Low
+E3310,Sales,Sales Manager,68700.0,Yes,3,0,0.267,Low
+E2674,Sales,Sales Representative,47700.0,No,3,1,0.267,Low
+E2030,Research & Development,Manufacturing Director,48300.0,No,3,2,0.267,Low
+E3128,Research & Development,Lab Technician,50000.0,Yes,2,2,0.265,Low
+E2207,Sales,Sales Representative,92500.0,No,3,0,0.264,Low
+E2917,Research & Development,Lab Technician,15000.0,Yes,4,1,0.264,Low
+E2035,Research & Development,Healthcare Rep,64100.0,Yes,4,1,0.264,Low
+E2517,Research & Development,Healthcare Rep,43900.0,No,2,1,0.263,Low
+E3007,Research & Development,Healthcare Rep,17600.0,No,3,1,0.263,Low
+E3279,Research & Development,Healthcare Rep,38700.0,No,4,1,0.263,Low
+E2633,Research & Development,Healthcare Rep,39200.0,No,3,2,0.263,Low
+E2811,Sales,Sales Representative,15000.0,No,2,4,0.262,Low
+E2754,Research & Development,Lab Technician,40200.0,No,3,2,0.262,Low
+E2976,Research & Development,Research Scientist,15000.0,No,4,1,0.261,Low
+E2041,Research & Development,Research Scientist,30000.0,No,3,3,0.261,Low
+E2252,Human Resources,HR Executive,44400.0,No,3,3,0.26,Low
+E2006,Research & Development,Lab Technician,77600.0,No,2,2,0.26,Low
+E3359,Research & Development,Manufacturing Director,39700.0,No,3,2,0.259,Low
+E3350,Research & Development,Research Scientist,22000.0,No,2,1,0.259,Low
+E2589,Research & Development,Research Scientist,45200.0,No,4,0,0.259,Low
+E2759,Research & Development,Lab Technician,19300.0,No,4,2,0.259,Low
+E2556,Research & Development,Healthcare Rep,21200.0,No,4,2,0.258,Low
+E3391,Sales,Sales Manager,49400.0,No,1,3,0.258,Low
+E2370,Human Resources,HR Executive,93800.0,No,3,1,0.258,Low
+E2492,Sales,Sales Executive,93900.0,Yes,3,2,0.258,Low
+E2793,Research & Development,Research Scientist,24000.0,No,4,4,0.257,Low
+E3458,Human Resources,HR Manager,56400.0,No,4,5,0.257,Low
+E2348,Research & Development,Manufacturing Director,44300.0,No,3,0,0.256,Low
+E2007,Research & Development,Lab Technician,46800.0,No,4,1,0.256,Low
+E2248,Sales,Sales Executive,19600.0,No,4,2,0.256,Low
+E2327,Research & Development,Manufacturing Director,74600.0,Yes,4,2,0.256,Low
+E3118,Research & Development,Healthcare Rep,63800.0,No,2,3,0.255,Low
+E3075,Research & Development,Lab Technician,42400.0,No,4,1,0.255,Low
+E2162,Research & Development,Manufacturing Director,95500.0,Yes,3,1,0.255,Low
+E2279,Research & Development,Lab Technician,64600.0,No,3,2,0.254,Low
+E2990,Sales,Sales Manager,24700.0,No,4,2,0.254,Low
+E2124,Research & Development,Healthcare Rep,84700.0,No,1,3,0.253,Low
+E2136,Sales,Sales Representative,98200.0,No,4,2,0.253,Low
+E3030,Research & Development,Research Scientist,21200.0,No,3,1,0.251,Low
+E2537,Human Resources,Recruiter,47500.0,No,3,2,0.251,Low
+E3048,Research & Development,Research Scientist,45700.0,Yes,4,1,0.251,Low
+E2281,Human Resources,Recruiter,118800.0,Yes,3,3,0.251,Low
+E2805,Research & Development,Research Scientist,51100.0,No,4,4,0.251,Low
+E3446,Research & Development,Manufacturing Director,17400.0,No,3,1,0.25,Low
+E3114,Research & Development,Manufacturing Director,48500.0,No,3,0,0.25,Low
+E2573,Research & Development,Manufacturing Director,74800.0,No,2,1,0.25,Low
+E2218,Human Resources,Recruiter,21900.0,No,2,6,0.25,Low
+E3211,Sales,Sales Manager,50800.0,No,3,3,0.249,Low
+E3473,Sales,Sales Manager,42600.0,No,4,2,0.249,Low
+E2897,Research & Development,Research Scientist,45100.0,No,3,0,0.248,Low
+E2065,Research & Development,Manufacturing Director,19400.0,No,3,2,0.248,Low
+E2631,Research & Development,Lab Technician,26100.0,No,3,2,0.247,Low
+E2756,Sales,Sales Representative,15700.0,No,4,0,0.247,Low
+E2999,Research & Development,Research Scientist,47900.0,No,1,4,0.246,Low
+E3009,Research & Development,Research Scientist,88700.0,Yes,3,3,0.246,Low
+E3325,Sales,Sales Executive,15000.0,No,3,4,0.246,Low
+E2477,Research & Development,Research Scientist,29800.0,No,1,0,0.245,Low
+E2426,Research & Development,Manufacturing Director,54900.0,No,3,3,0.245,Low
+E2494,Research & Development,Lab Technician,100400.0,Yes,2,1,0.244,Low
+E3203,Research & Development,Healthcare Rep,119200.0,No,3,3,0.243,Low
+E2109,Research & Development,Lab Technician,32600.0,No,3,3,0.242,Low
+E2493,Human Resources,HR Manager,49200.0,No,4,1,0.242,Low
+E2204,Research & Development,Lab Technician,23800.0,No,2,1,0.242,Low
+E2890,Sales,Sales Representative,53100.0,No,1,1,0.242,Low
+E2372,Research & Development,Research Scientist,113000.0,No,2,0,0.242,Low
+E3117,Sales,Sales Manager,66000.0,No,2,1,0.241,Low
+E2363,Sales,Sales Executive,19000.0,No,4,3,0.241,Low
+E2895,Research & Development,Healthcare Rep,35700.0,No,4,0,0.241,Low
+E3455,Research & Development,Healthcare Rep,97800.0,No,4,0,0.24,Low
+E2951,Sales,Sales Manager,66600.0,Yes,2,2,0.24,Low
+E2757,Research & Development,Lab Technician,38100.0,No,4,4,0.239,Low
+E2376,Research & Development,Research Scientist,66100.0,No,3,0,0.239,Low
+E2299,Research & Development,Healthcare Rep,25200.0,No,4,1,0.238,Low
+E3017,Research & Development,Lab Technician,29900.0,Yes,4,2,0.238,Low
+E3316,Research & Development,Manufacturing Director,55000.0,Yes,4,1,0.238,Low
+E2807,Research & Development,Research Scientist,67800.0,No,3,1,0.238,Low
+E2145,Sales,Sales Representative,131100.0,Yes,4,3,0.238,Low
+E2612,Research & Development,Research Scientist,38100.0,No,3,3,0.236,Low
+E2942,Research & Development,Research Scientist,42000.0,No,4,3,0.236,Low
+E2416,Research & Development,Healthcare Rep,45800.0,No,4,0,0.235,Low
+E2310,Research & Development,Manufacturing Director,29700.0,No,1,0,0.235,Low
+E2640,Research & Development,Research Scientist,48800.0,No,3,3,0.233,Low
+E2998,Sales,Sales Manager,105300.0,No,1,2,0.232,Low
+E2128,Research & Development,Manufacturing Director,37100.0,No,4,2,0.231,Low
+E2320,Research & Development,Healthcare Rep,44500.0,No,4,3,0.231,Low
+E2491,Sales,Sales Executive,46700.0,No,1,0,0.23,Low
+E3054,Sales,Sales Manager,19500.0,No,4,1,0.23,Low
+E2637,Research & Development,Research Scientist,25400.0,No,4,2,0.229,Low
+E2029,Research & Development,Healthcare Rep,122700.0,Yes,1,0,0.229,Low
+E2592,Research & Development,Lab Technician,50800.0,No,4,0,0.229,Low
+E3332,Sales,Sales Manager,49200.0,No,4,0,0.227,Low
+E2664,Research & Development,Research Scientist,113900.0,No,1,2,0.227,Low
+E3031,Research & Development,Lab Technician,25100.0,No,4,0,0.227,Low
+E2529,Sales,Sales Executive,65000.0,No,3,2,0.227,Low
+E2583,Research & Development,Research Scientist,118000.0,No,2,1,0.227,Low
+E2125,Sales,Sales Manager,48000.0,No,4,0,0.226,Low
+E3474,Research & Development,Lab Technician,75100.0,No,3,1,0.226,Low
+E2102,Sales,Sales Manager,116400.0,Yes,4,2,0.226,Low
+E3138,Sales,Sales Representative,76800.0,No,3,0,0.226,Low
+E2792,Research & Development,Manufacturing Director,41100.0,No,4,2,0.225,Low
+E2394,Sales,Sales Manager,26000.0,No,3,3,0.225,Low
+E3228,Research & Development,Research Scientist,15300.0,No,3,2,0.225,Low
+E3025,Research & Development,Manufacturing Director,24200.0,No,4,0,0.225,Low
+E2668,Research & Development,Manufacturing Director,51900.0,Yes,3,2,0.225,Low
+E3233,Sales,Sales Executive,122100.0,Yes,4,3,0.224,Low
+E3280,Research & Development,Research Scientist,101200.0,No,3,0,0.223,Low
+E3407,Research & Development,Manufacturing Director,15000.0,No,3,1,0.222,Low
+E2175,Sales,Sales Representative,75000.0,No,4,1,0.222,Low
+E3006,Research & Development,Lab Technician,25500.0,No,2,0,0.222,Low
+E3182,Research & Development,Healthcare Rep,30500.0,No,4,3,0.221,Low
+E2250,Research & Development,Lab Technician,55900.0,Yes,4,0,0.221,Low
+E3323,Research & Development,Manufacturing Director,30700.0,No,1,0,0.221,Low
+E3477,Sales,Sales Manager,44100.0,No,4,1,0.221,Low
+E2475,Sales,Sales Executive,49300.0,Yes,4,1,0.221,Low
+E2168,Research & Development,Manufacturing Director,20600.0,No,3,2,0.22,Low
+E2254,Sales,Sales Representative,128300.0,No,1,0,0.22,Low
+E3390,Research & Development,Research Scientist,56600.0,No,2,2,0.219,Low
+E2380,Sales,Sales Executive,48300.0,No,4,3,0.219,Low
+E2688,Research & Development,Manufacturing Director,71200.0,No,4,1,0.218,Low
+E2752,Research & Development,Healthcare Rep,86400.0,No,4,3,0.217,Low
+E3320,Sales,Sales Executive,42600.0,No,3,3,0.216,Low
+E3394,Research & Development,Lab Technician,34400.0,No,3,2,0.216,Low
+E2672,Research & Development,Lab Technician,37800.0,No,2,3,0.215,Low
+E3230,Research & Development,Manufacturing Director,18300.0,No,3,2,0.214,Low
+E3273,Human Resources,Recruiter,98100.0,Yes,3,0,0.214,Low
+E2721,Research & Development,Research Scientist,70800.0,No,3,1,0.213,Low
+E2443,Research & Development,Healthcare Rep,41300.0,No,1,3,0.213,Low
+E3219,Research & Development,Healthcare Rep,102900.0,No,4,2,0.212,Low
+E2071,Research & Development,Manufacturing Director,47900.0,No,2,1,0.211,Low
+E3405,Research & Development,Manufacturing Director,37100.0,No,3,2,0.211,Low
+E3129,Research & Development,Research Scientist,77300.0,No,1,1,0.21,Low
+E2053,Research & Development,Healthcare Rep,36200.0,No,3,0,0.21,Low
+E2875,Sales,Sales Representative,51100.0,No,4,3,0.21,Low
+E3314,Human Resources,Recruiter,19600.0,No,4,3,0.21,Low
+E2549,Research & Development,Lab Technician,49600.0,No,4,1,0.208,Low
+E3272,Research & Development,Manufacturing Director,38400.0,No,1,1,0.208,Low
+E2430,Sales,Sales Representative,80000.0,No,3,2,0.206,Low
+E2692,Research & Development,Research Scientist,72500.0,No,1,1,0.206,Low
+E2332,Research & Development,Healthcare Rep,82300.0,No,4,5,0.206,Low
+E3472,Research & Development,Healthcare Rep,124200.0,No,3,0,0.205,Low
+E2881,Human Resources,Recruiter,19800.0,No,4,0,0.205,Low
+E2564,Sales,Sales Executive,44800.0,No,4,1,0.203,Low
+E2228,Research & Development,Research Scientist,46700.0,No,4,0,0.203,Low
+E2682,Sales,Sales Executive,21100.0,No,3,1,0.202,Low
+E2262,Research & Development,Manufacturing Director,37500.0,No,3,2,0.202,Low
+E2902,Sales,Sales Executive,48100.0,No,4,0,0.2,Low
+E3488,Research & Development,Manufacturing Director,36800.0,No,1,3,0.2,Low
+E3456,Sales,Sales Manager,106900.0,No,2,2,0.2,Low
+E2685,Research & Development,Research Scientist,19200.0,No,4,3,0.2,Low
+E3093,Research & Development,Research Scientist,73500.0,No,3,4,0.199,Low
+E3183,Sales,Sales Executive,27600.0,No,3,1,0.199,Low
+E2980,Sales,Sales Representative,41100.0,No,3,2,0.198,Low
+E2043,Research & Development,Healthcare Rep,26400.0,No,4,1,0.198,Low
+E2410,Research & Development,Lab Technician,96800.0,No,1,2,0.197,Low
+E3420,Research & Development,Healthcare Rep,49700.0,No,3,2,0.197,Low
+E2278,Research & Development,Lab Technician,33200.0,Yes,4,1,0.197,Low
+E2226,Research & Development,Lab Technician,71800.0,Yes,4,0,0.196,Low
+E2865,Sales,Sales Executive,18400.0,No,2,1,0.196,Low
+E2977,Research & Development,Manufacturing Director,44000.0,No,3,1,0.195,Low
+E3172,Sales,Sales Manager,89700.0,No,4,1,0.194,Low
+E2437,Research & Development,Healthcare Rep,66800.0,No,4,2,0.194,Low
+E2819,Research & Development,Manufacturing Director,109800.0,Yes,4,2,0.193,Low
+E2986,Sales,Sales Representative,24400.0,No,4,1,0.193,Low
+E2059,Research & Development,Lab Technician,22200.0,No,3,0,0.193,Low
+E3404,Research & Development,Research Scientist,16900.0,No,3,2,0.192,Low
+E2538,Sales,Sales Representative,51500.0,No,3,2,0.192,Low
+E2790,Research & Development,Healthcare Rep,123400.0,Yes,3,0,0.192,Low
+E2785,Sales,Sales Representative,46000.0,No,2,1,0.19,Low
+E3380,Sales,Sales Executive,73800.0,No,3,1,0.189,Low
+E3136,Sales,Sales Executive,69900.0,No,4,2,0.189,Low
+E2170,Research & Development,Manufacturing Director,15000.0,No,4,2,0.189,Low
+E3364,Research & Development,Lab Technician,24500.0,No,4,2,0.188,Low
+E2506,Research & Development,Lab Technician,15000.0,No,3,1,0.188,Low
+E2259,Sales,Sales Representative,28800.0,No,3,2,0.188,Low
+E3447,Research & Development,Manufacturing Director,58000.0,No,2,1,0.188,Low
+E2891,Sales,Sales Executive,41000.0,No,3,0,0.188,Low
+E2604,Research & Development,Research Scientist,23500.0,No,4,3,0.187,Low
+E3187,Research & Development,Healthcare Rep,27400.0,No,4,1,0.187,Low
+E3019,Research & Development,Healthcare Rep,70400.0,No,3,2,0.187,Low
+E2309,Research & Development,Lab Technician,76700.0,No,3,2,0.186,Low
+E2289,Research & Development,Lab Technician,77400.0,No,3,1,0.185,Low
+E2569,Research & Development,Manufacturing Director,51900.0,No,1,2,0.185,Low
+E2626,Research & Development,Lab Technician,90300.0,Yes,3,1,0.183,Low
+E3193,Research & Development,Research Scientist,30900.0,No,4,0,0.182,Low
+E2975,Research & Development,Research Scientist,49800.0,No,2,1,0.181,Low
+E2187,Research & Development,Lab Technician,45900.0,No,4,0,0.181,Low
+E2032,Research & Development,Manufacturing Director,86600.0,No,4,2,0.181,Low
+E2967,Sales,Sales Manager,67300.0,No,2,1,0.18,Low
+E2654,Sales,Sales Executive,62100.0,No,4,5,0.18,Low
+E3485,Sales,Sales Representative,68000.0,Yes,4,1,0.18,Low
+E2960,Sales,Sales Representative,82800.0,No,2,2,0.177,Low
+E3297,Research & Development,Healthcare Rep,56600.0,No,4,3,0.177,Low
+E2387,Sales,Sales Executive,79400.0,No,4,3,0.176,Low
+E2326,Research & Development,Research Scientist,46100.0,No,4,0,0.176,Low
+E3442,Sales,Sales Representative,82400.0,No,4,1,0.175,Low
+E2643,Research & Development,Manufacturing Director,34900.0,No,4,1,0.173,Low
+E2237,Research & Development,Lab Technician,74900.0,No,1,2,0.173,Low
+E3013,Research & Development,Lab Technician,66400.0,No,2,0,0.173,Low
+E3336,Research & Development,Research Scientist,131000.0,Yes,4,3,0.172,Low
+E2920,Research & Development,Manufacturing Director,19500.0,No,4,1,0.172,Low
+E2234,Human Resources,Recruiter,15000.0,No,2,3,0.171,Low
+E2288,Research & Development,Lab Technician,23200.0,No,1,4,0.171,Low
+E2558,Research & Development,Research Scientist,68200.0,No,3,3,0.171,Low
+E2033,Sales,Sales Representative,47200.0,No,2,2,0.169,Low
+E2056,Research & Development,Lab Technician,75400.0,No,4,0,0.169,Low
+E3454,Research & Development,Manufacturing Director,56700.0,No,3,0,0.167,Low
+E2523,Sales,Sales Representative,39800.0,No,4,8,0.167,Low
+E2662,Research & Development,Lab Technician,67600.0,No,4,1,0.167,Low
+E2311,Research & Development,Healthcare Rep,108800.0,Yes,3,1,0.166,Low
+E2546,Sales,Sales Executive,103700.0,Yes,3,1,0.166,Low
+E2680,Research & Development,Healthcare Rep,90500.0,No,1,0,0.166,Low
+E2547,Research & Development,Lab Technician,71600.0,No,2,4,0.166,Low
+E2345,Sales,Sales Executive,101100.0,No,1,2,0.165,Low
+E3087,Sales,Sales Executive,92300.0,No,1,1,0.165,Low
+E2823,Sales,Sales Executive,76000.0,Yes,3,0,0.165,Low
+E3333,Research & Development,Lab Technician,47800.0,No,3,3,0.164,Low
+E2373,Research & Development,Research Scientist,76100.0,No,3,0,0.164,Low
+E2158,Research & Development,Lab Technician,51900.0,No,3,0,0.164,Low
+E2002,Sales,Sales Representative,48800.0,No,4,1,0.163,Low
+E2135,Sales,Sales Manager,42200.0,No,3,1,0.163,Low
+E2211,Research & Development,Research Scientist,55400.0,No,4,3,0.163,Low
+E2201,Research & Development,Research Scientist,78900.0,No,3,4,0.16,Low
+E3283,Research & Development,Manufacturing Director,55100.0,No,4,0,0.16,Low
+E3393,Sales,Sales Executive,22000.0,No,4,3,0.159,Low
+E3024,Research & Development,Healthcare Rep,117200.0,No,2,5,0.158,Low
+E3371,Human Resources,Recruiter,55000.0,Yes,3,0,0.158,Low
+E3291,Research & Development,Lab Technician,52700.0,No,4,2,0.158,Low
+E2045,Sales,Sales Representative,18300.0,No,3,1,0.158,Low
+E2587,Sales,Sales Executive,95600.0,No,3,3,0.158,Low
+E2844,Research & Development,Manufacturing Director,50300.0,No,4,1,0.158,Low
+E2730,Sales,Sales Manager,67400.0,No,3,1,0.158,Low
+E2689,Sales,Sales Representative,94900.0,No,2,2,0.158,Low
+E2467,Research & Development,Manufacturing Director,89200.0,No,4,0,0.157,Low
+E2074,Research & Development,Lab Technician,53100.0,No,3,3,0.156,Low
+E2871,Sales,Sales Executive,119700.0,No,3,1,0.156,Low
+E2849,Sales,Sales Manager,93600.0,No,2,2,0.156,Low
+E2479,Research & Development,Research Scientist,75600.0,No,2,1,0.156,Low
+E2901,Research & Development,Research Scientist,77900.0,No,2,3,0.155,Low
+E2454,Research & Development,Research Scientist,73400.0,No,3,3,0.155,Low
+E2627,Sales,Sales Representative,92400.0,No,3,3,0.155,Low
+E2934,Research & Development,Lab Technician,42600.0,No,1,1,0.154,Low
+E3410,Sales,Sales Representative,54700.0,No,4,1,0.154,Low
+E2948,Research & Development,Healthcare Rep,46500.0,No,4,2,0.154,Low
+E2142,Research & Development,Manufacturing Director,69500.0,No,1,0,0.153,Low
+E2913,Research & Development,Lab Technician,49200.0,No,3,3,0.153,Low
+E3163,Sales,Sales Manager,46800.0,No,4,1,0.152,Low
+E2157,Sales,Sales Executive,18700.0,No,4,4,0.152,Low
+E3236,Research & Development,Healthcare Rep,51600.0,No,3,1,0.152,Low
+E3475,Sales,Sales Executive,52500.0,No,1,4,0.151,Low
+E2063,Research & Development,Healthcare Rep,106700.0,No,3,1,0.15,Low
+E2954,Human Resources,Recruiter,69500.0,No,3,2,0.149,Low
+E2742,Research & Development,Lab Technician,73800.0,No,2,0,0.148,Low
+E2609,Research & Development,Manufacturing Director,46200.0,No,4,0,0.148,Low
+E2907,Sales,Sales Manager,35300.0,No,2,1,0.148,Low
+E2770,Research & Development,Manufacturing Director,64900.0,No,4,3,0.148,Low
+E2679,Human Resources,Recruiter,68100.0,No,3,1,0.148,Low
+E3418,Sales,Sales Representative,102600.0,No,3,1,0.147,Low
+E3167,Research & Development,Lab Technician,109500.0,Yes,4,2,0.147,Low
+E2963,Research & Development,Manufacturing Director,52000.0,No,3,1,0.145,Low
+E3261,Sales,Sales Manager,99600.0,No,2,1,0.143,Low
+E3421,Research & Development,Healthcare Rep,91200.0,No,3,1,0.142,Low
+E2480,Research & Development,Manufacturing Director,49400.0,No,4,1,0.141,Low
+E3239,Research & Development,Healthcare Rep,71900.0,No,4,2,0.141,Low
+E3292,Research & Development,Healthcare Rep,42800.0,No,3,0,0.141,Low
+E2113,Sales,Sales Representative,50300.0,No,3,1,0.141,Low
+E2087,Research & Development,Manufacturing Director,30500.0,No,4,2,0.141,Low
+E2489,Research & Development,Manufacturing Director,76400.0,No,1,2,0.14,Low
+E2209,Research & Development,Research Scientist,27900.0,No,4,1,0.138,Low
+E2691,Sales,Sales Manager,43800.0,No,4,3,0.138,Low
+E2560,Sales,Sales Manager,64300.0,No,4,4,0.137,Low
+E2038,Sales,Sales Manager,122400.0,Yes,3,1,0.137,Low
+E2313,Sales,Sales Manager,108600.0,No,3,1,0.136,Low
+E2705,Research & Development,Healthcare Rep,126200.0,No,3,2,0.136,Low
+E3255,Research & Development,Healthcare Rep,50300.0,No,4,1,0.135,Low
+E3205,Sales,Sales Manager,48700.0,No,3,1,0.135,Low
+E2788,Research & Development,Manufacturing Director,105700.0,No,3,1,0.135,Low
+E3060,Sales,Sales Representative,116000.0,Yes,4,2,0.135,Low
+E2816,Sales,Sales Manager,19600.0,No,4,0,0.135,Low
+E2530,Sales,Sales Executive,85000.0,No,1,0,0.134,Low
+E2638,Sales,Sales Manager,111100.0,No,2,0,0.132,Low
+E2392,Sales,Sales Representative,122200.0,No,4,0,0.131,Low
+E2503,Research & Development,Manufacturing Director,66900.0,No,4,1,0.13,Low
+E2568,Sales,Sales Executive,76900.0,No,2,2,0.13,Low
+E2614,Research & Development,Manufacturing Director,41600.0,No,4,0,0.13,Low
+E3284,Human Resources,HR Executive,51200.0,No,4,2,0.13,Low
+E2428,Research & Development,Manufacturing Director,25600.0,No,4,2,0.129,Low
+E2973,Research & Development,Research Scientist,53900.0,No,4,1,0.129,Low
+E2005,Human Resources,HR Executive,73100.0,No,3,1,0.129,Low
+E3148,Sales,Sales Representative,43000.0,No,4,1,0.128,Low
+E3011,Sales,Sales Executive,42100.0,No,4,1,0.128,Low
+E2758,Sales,Sales Executive,104100.0,No,4,0,0.127,Low
+E2413,Sales,Sales Manager,44300.0,No,4,2,0.127,Low
+E3109,Research & Development,Lab Technician,50800.0,Yes,4,0,0.125,Low
+E2814,Research & Development,Healthcare Rep,118100.0,No,2,3,0.125,Low
+E2763,Research & Development,Manufacturing Director,18500.0,No,3,0,0.125,Low
+E2644,Research & Development,Lab Technician,60400.0,No,2,0,0.125,Low
+E2850,Research & Development,Lab Technician,71300.0,Yes,4,2,0.124,Low
+E2845,Sales,Sales Manager,78600.0,No,4,2,0.124,Low
+E2107,Research & Development,Healthcare Rep,112400.0,No,4,2,0.123,Low
+E2848,Research & Development,Lab Technician,52500.0,No,3,2,0.122,Low
+E2726,Research & Development,Manufacturing Director,42600.0,No,3,3,0.122,Low
+E3040,Research & Development,Lab Technician,42100.0,No,3,3,0.121,Low
+E2459,Sales,Sales Executive,70500.0,No,3,4,0.121,Low
+E3432,Sales,Sales Manager,44200.0,No,2,2,0.121,Low
+E2735,Research & Development,Healthcare Rep,70800.0,No,4,3,0.121,Low
+E2704,Sales,Sales Executive,134400.0,No,3,3,0.12,Low
+E2595,Research & Development,Lab Technician,81900.0,Yes,3,2,0.12,Low
+E2540,Research & Development,Manufacturing Director,41100.0,No,4,2,0.119,Low
+E3416,Research & Development,Lab Technician,42700.0,No,4,6,0.119,Low
+E2969,Sales,Sales Executive,117400.0,No,4,1,0.119,Low
+E2671,Human Resources,Recruiter,74900.0,No,3,2,0.119,Low
+E3021,Research & Development,Lab Technician,84500.0,Yes,2,4,0.118,Low
+E3397,Research & Development,Healthcare Rep,101000.0,Yes,4,1,0.118,Low
+E2334,Research & Development,Lab Technician,67800.0,No,2,0,0.117,Low
+E3214,Sales,Sales Executive,87300.0,No,4,1,0.117,Low
+E2994,Research & Development,Research Scientist,48000.0,No,3,2,0.116,Low
+E2089,Research & Development,Manufacturing Director,55500.0,No,1,1,0.115,Low
+E3157,Sales,Sales Representative,58700.0,Yes,3,2,0.114,Low
+E2245,Research & Development,Healthcare Rep,49300.0,No,4,1,0.114,Low
+E2232,Research & Development,Research Scientist,43400.0,No,4,2,0.113,Low
+E2093,Research & Development,Manufacturing Director,22700.0,No,4,0,0.113,Low
+E2118,Sales,Sales Manager,63100.0,No,2,1,0.113,Low
+E2243,Sales,Sales Executive,89200.0,No,2,2,0.113,Low
+E3449,Research & Development,Manufacturing Director,26700.0,No,3,3,0.113,Low
+E2456,Research & Development,Lab Technician,49500.0,No,3,2,0.112,Low
+E2068,Sales,Sales Manager,73100.0,No,1,3,0.112,Low
+E2445,Research & Development,Healthcare Rep,61600.0,No,4,3,0.112,Low
+E2842,Research & Development,Manufacturing Director,78400.0,No,4,0,0.11,Low
+E2462,Human Resources,Recruiter,53400.0,No,2,1,0.109,Low
+E2408,Sales,Sales Manager,85500.0,No,3,1,0.108,Low
+E2918,Research & Development,Lab Technician,41200.0,No,3,2,0.107,Low
+E2525,Sales,Sales Manager,88200.0,No,3,5,0.107,Low
+E3076,Research & Development,Lab Technician,116800.0,No,3,1,0.105,Low
+E3184,Sales,Sales Manager,74200.0,No,4,4,0.105,Low
+E2391,Research & Development,Lab Technician,20200.0,No,4,3,0.103,Low
+E2879,Research & Development,Research Scientist,80200.0,No,2,4,0.102,Low
+E3435,Research & Development,Healthcare Rep,54900.0,No,1,2,0.102,Low
+E2794,Research & Development,Research Scientist,116800.0,No,2,1,0.102,Low
+E2097,Human Resources,HR Manager,129100.0,No,4,4,0.101,Low
+E2708,Sales,Sales Manager,40100.0,No,3,0,0.101,Low
+E2474,Sales,Sales Executive,38200.0,No,4,3,0.101,Low
+E3471,Sales,Sales Representative,83000.0,No,4,3,0.101,Low
+E2767,Sales,Sales Executive,97400.0,No,2,1,0.1,Low
+E2112,Research & Development,Research Scientist,117600.0,No,3,2,0.099,Low
+E2185,Sales,Sales Manager,43800.0,No,4,2,0.099,Low
+E2522,Research & Development,Lab Technician,94500.0,No,2,0,0.098,Low
+E2069,Research & Development,Manufacturing Director,69200.0,No,1,2,0.097,Low
+E3102,Sales,Sales Executive,99300.0,No,3,5,0.097,Low
+E2390,Research & Development,Lab Technician,121400.0,Yes,4,1,0.096,Low
+E2213,Sales,Sales Executive,71100.0,No,2,2,0.095,Low
+E2189,Research & Development,Lab Technician,56400.0,No,4,1,0.094,Low
+E2389,Sales,Sales Representative,83700.0,No,3,1,0.094,Low
+E2099,Sales,Sales Representative,43200.0,No,4,2,0.093,Low
+E2024,Research & Development,Manufacturing Director,100800.0,No,3,1,0.092,Low
+E2343,Sales,Sales Executive,97300.0,No,1,0,0.092,Low
+E3094,Research & Development,Manufacturing Director,104000.0,No,1,1,0.092,Low
+E2051,Sales,Sales Manager,107500.0,Yes,4,2,0.091,Low
+E3489,Sales,Sales Executive,85300.0,No,2,1,0.091,Low
+E3001,Research & Development,Lab Technician,125900.0,No,2,0,0.091,Low
+E2482,Research & Development,Healthcare Rep,96100.0,No,3,1,0.09,Low
+E2873,Human Resources,Recruiter,51000.0,No,4,1,0.088,Low
+E3258,Research & Development,Manufacturing Director,74800.0,No,3,2,0.088,Low
+E2344,Human Resources,HR Executive,100700.0,No,2,2,0.088,Low
+E2628,Research & Development,Manufacturing Director,24100.0,No,4,2,0.088,Low
+E3080,Human Resources,Recruiter,48300.0,No,4,1,0.087,Low
+E3282,Research & Development,Healthcare Rep,83200.0,No,3,2,0.087,Low
+E2295,Sales,Sales Manager,74400.0,No,4,3,0.087,Low
+E3363,Research & Development,Lab Technician,42600.0,No,3,2,0.086,Low
+E2171,Research & Development,Lab Technician,40500.0,No,4,3,0.086,Low
+E2988,Sales,Sales Executive,70600.0,No,4,1,0.086,Low
+E2247,Research & Development,Manufacturing Director,72800.0,No,4,1,0.085,Low
+E2167,Human Resources,Recruiter,74900.0,No,4,2,0.084,Low
+E3319,Research & Development,Lab Technician,45100.0,No,4,2,0.084,Low
+E3061,Research & Development,Lab Technician,95800.0,No,4,1,0.084,Low
+E2605,Research & Development,Lab Technician,115700.0,No,3,3,0.083,Low
+E3185,Research & Development,Manufacturing Director,89100.0,No,3,2,0.081,Low
+E2017,Research & Development,Manufacturing Director,80100.0,No,3,3,0.081,Low
+E3192,Research & Development,Manufacturing Director,99000.0,No,2,2,0.08,Low
+E3376,Research & Development,Manufacturing Director,47400.0,No,3,1,0.08,Low
+E3422,Research & Development,Research Scientist,112800.0,No,1,3,0.08,Low
+E3334,Research & Development,Manufacturing Director,54200.0,No,3,2,0.079,Low
+E2840,Research & Development,Lab Technician,67200.0,No,1,2,0.079,Low
+E2276,Research & Development,Research Scientist,43700.0,No,4,5,0.079,Low
+E2997,Human Resources,Recruiter,49600.0,No,4,1,0.079,Low
+E2424,Research & Development,Manufacturing Director,44300.0,No,4,0,0.077,Low
+E2205,Sales,Sales Manager,72900.0,No,4,1,0.077,Low
+E2049,Human Resources,HR Manager,112900.0,No,4,1,0.077,Low
+E2772,Research & Development,Healthcare Rep,103500.0,No,4,3,0.076,Low
+E2490,Sales,Sales Executive,126100.0,Yes,4,0,0.076,Low
+E2318,Research & Development,Lab Technician,50500.0,No,4,2,0.075,Low
+E2314,Research & Development,Research Scientist,114400.0,No,2,2,0.074,Low
+E2831,Sales,Sales Executive,51500.0,No,4,4,0.074,Low
+E2535,Research & Development,Manufacturing Director,106600.0,No,4,0,0.074,Low
+E3367,Sales,Sales Representative,82100.0,No,3,1,0.073,Low
+E2014,Research & Development,Lab Technician,118600.0,No,4,5,0.072,Low
+E2968,Research & Development,Manufacturing Director,50700.0,No,4,2,0.072,Low
+E2746,Research & Development,Lab Technician,72000.0,No,3,1,0.072,Low
+E2223,Research & Development,Lab Technician,97000.0,No,1,3,0.071,Low
+E2409,Research & Development,Manufacturing Director,60500.0,No,4,0,0.071,Low
+E2000,Research & Development,Lab Technician,121900.0,No,3,0,0.071,Low
+E2471,Research & Development,Healthcare Rep,98000.0,No,4,2,0.07,Low
+E2121,Research & Development,Healthcare Rep,91900.0,No,1,2,0.07,Low
+E2846,Sales,Sales Manager,91300.0,No,4,1,0.069,Low
+E3305,Research & Development,Healthcare Rep,74600.0,No,3,2,0.067,Low
+E3032,Research & Development,Lab Technician,60300.0,No,3,1,0.065,Low
+E2597,Research & Development,Lab Technician,86800.0,No,3,1,0.064,Low
+E3304,Sales,Sales Manager,67900.0,No,4,2,0.063,Low
+E2882,Human Resources,Recruiter,65800.0,No,2,3,0.062,Low
+E2312,Research & Development,Manufacturing Director,41300.0,No,4,3,0.061,Low
+E2983,Research & Development,Lab Technician,44900.0,No,4,1,0.059,Low
+E3195,Sales,Sales Manager,110600.0,No,4,1,0.059,Low
+E3020,Research & Development,Lab Technician,125300.0,No,2,1,0.058,Low
+E2487,Research & Development,Research Scientist,120700.0,No,3,1,0.057,Low
+E3181,Research & Development,Manufacturing Director,118100.0,No,3,1,0.057,Low
+E3437,Research & Development,Lab Technician,93800.0,No,4,3,0.057,Low
+E2776,Sales,Sales Executive,47400.0,No,4,2,0.057,Low
+E2670,Sales,Sales Manager,121300.0,No,3,2,0.056,Low
+E2501,Research & Development,Lab Technician,92900.0,No,2,0,0.055,Low
+E2591,Research & Development,Lab Technician,122200.0,Yes,4,3,0.054,Low
+E3250,Sales,Sales Representative,128300.0,No,1,1,0.053,Low
+E2439,Research & Development,Lab Technician,119600.0,No,1,3,0.052,Low
+E3194,Sales,Sales Executive,95200.0,No,3,1,0.052,Low
+E3348,Sales,Sales Executive,99300.0,No,4,2,0.051,Low
+E2862,Research & Development,Manufacturing Director,90800.0,No,4,2,0.051,Low
+E2137,Research & Development,Manufacturing Director,103700.0,No,2,1,0.049,Low
+E2709,Research & Development,Manufacturing Director,52200.0,No,4,1,0.046,Low
+E2022,Research & Development,Lab Technician,109400.0,No,4,3,0.042,Low
+E2623,Research & Development,Manufacturing Director,73800.0,No,3,3,0.04,Low
+E3098,Research & Development,Lab Technician,121000.0,No,3,3,0.037,Low
+E2821,Research & Development,Manufacturing Director,94000.0,No,4,1,0.037,Low
+E2985,Research & Development,Healthcare Rep,91900.0,No,4,2,0.036,Low
+E2750,Research & Development,Lab Technician,101000.0,No,3,0,0.035,Low
+E3269,Research & Development,Research Scientist,126200.0,No,4,2,0.035,Low
+E2723,Sales,Sales Executive,95300.0,No,2,1,0.035,Low
+E2338,Research & Development,Lab Technician,75400.0,No,4,2,0.03,Low
+E3074,Research & Development,Manufacturing Director,115200.0,No,4,1,0.029,Low
+E2699,Research & Development,Research Scientist,117900.0,No,4,3,0.029,Low
+E2781,Research & Development,Lab Technician,134800.0,No,1,2,0.029,Low
+E2127,Research & Development,Lab Technician,121300.0,No,4,2,0.028,Low
+E3052,Research & Development,Manufacturing Director,36000.0,No,4,2,0.028,Low
+E3041,Research & Development,Manufacturing Director,125300.0,No,4,0,0.028,Low
+E2085,Research & Development,Manufacturing Director,120700.0,No,1,2,0.027,Low
+E3079,Research & Development,Lab Technician,126000.0,No,2,1,0.024,Low
+E3362,Human Resources,Recruiter,107200.0,No,2,2,0.023,Low
+E2110,Research & Development,Lab Technician,112400.0,No,3,1,0.02,Low
+E2722,Research & Development,Manufacturing Director,124700.0,No,1,4,0.018,Low
+E3469,Sales,Sales Representative,122800.0,No,4,2,0.016,Low
+E2478,Research & Development,Lab Technician,132800.0,No,2,4,0.011,Low

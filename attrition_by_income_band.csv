@@ -1,0 +1,5 @@
+income_band,headcount,leavers,attrition_rate_%
+Low,375,91,24.3
+Mid-Low,375,58,15.5
+Mid-High,375,67,17.9
+High,375,21,5.6
